@@ -2,7 +2,7 @@
 
 ### 📆 Planning
 
-- [🌐 Skill Spec [FrontEnd]](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%94%A8-Skill-Spec-%5BFE%5D)
+- [🌐 Skill Spec [FrontEnd]](https://github.com/tTab1204/Cooking_project/wiki/%F0%9F%8C%90-Skill-Spec-%5BFrontEnd%5D)
 
 - [🛠 Skill Spec [BackEnd]](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%94%A8-Skill-Spec-%5BBE%5D)
 
