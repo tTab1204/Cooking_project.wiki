@@ -20,6 +20,6 @@
 
 - [GitHub Rule](https://github.com/tTab1204/Cooking_project/wiki/GitHub-Rule)
 
-- [Commit Convention]()
+- [Commit Convention](https://github.com/tTab1204/Cooking_project/wiki/Commit-Convention)
 
 - [Coding Convention]()
