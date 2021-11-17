@@ -1,1 +1,4 @@
-Welcome Home!
+## 👨🏻‍🍳 Cooking!
+```
+요리 공유 플랫폼! 
+```
