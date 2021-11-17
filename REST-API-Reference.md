@@ -1,5 +1,5 @@
 ### Apis
-| [users](#users)  | [hosts](#hosts) | [events](#events)  | [kitchens](#kitchens)  | [like](#like)  |[reviews](#reviews) | [follow](#follows) |
+| [users](#users)  | [hosts](#hosts) | [events](#events)  | [kitchens](#kitchens)  | [like](#like)  |[reviews](#reviews) | [follow](#follow) |
 | :--------: | :--------: | :--------: | :--------: | :--------: |:--------: | :--------: |
 
 
@@ -62,7 +62,12 @@
 ### follow
 | Members | Descriptions |
 |--|--|
-| **POST** /users/register | [회원가입](#회원가입-post-usersregister) | 
+| **POST** /follow/follow-number| [특정 호스트에 대한 팔로우 개수 조회](#특정-호스트에-대한-팔로우-개수-조회-post-followfollow-number) | 
+| **POST** /follow/followed| [특정 호스트에 대한 팔로우 여부 확인](#특정-호스트에-대한-팔로우-여부-확인-post-followfollowed) | 
+| **POST** /follow/show-host-followers| [특정 호스트에 대한 팔로워 목록 조회](#특정-호스트에-대한-팔로워-목록-조회-post-followshow-host-followers) | 
+| **POST** /follow/removeFollow| [특정 호스트에 대해 팔로우 취소](#특정-호스트에-대해-팔로우-취소-post-followremoveFollow) | 
+| **POST** /follow/addFollow| [특정 호스트에 대해 팔로우 추가](#특정-호스트에-대해-팔로우우-추가-post-followaddFollow) | 
+
 
 #### 회원가입 POST /users/register
 - 프론트에서 이메일, 비밀번호, 유저 성, 유저 이름, 유저 이미지를 보내줍니다.
