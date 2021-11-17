@@ -26,7 +26,9 @@
 ### events
 | Members | Descriptions |
 |--|--|
-| **POST** /users/register | [회원가입](#회원가입-post-usersregister) | 
+| **POST** /events/upload-event | [이벤트 등록](#이벤트-등록-post-hostsupload-event) |
+| **POST** /events/show-events | [이벤트 조회](#이벤트-등록-post-hostsshow-events) | 
+| **GET** /events/events_by_id/{eventId}&type=single | [이벤트 상세 정보 조회](#이벤트-상세-정보-조회-get-eventsevents_by_id{eventId}&type=single) | 
 
 ### kitchens
 | Members | Descriptions |
