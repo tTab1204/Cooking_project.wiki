@@ -263,12 +263,14 @@
 **Request parameters**
 | Parameter | Type | Description
 |--|--|--
-| writer | string | 결제한 상품(=이벤트) id입니다.
-| name | string | 결제한 상품(=이벤트)의 이름입니다.
-| email | string | 결제한 상품(=이벤트)의 가격입니다.
-| kitchen_experience | string | 결제한 상품의 개수입니다.
-| kitchen_experience | string | 결제한 상품의 개수입니다.
-| kitchen_experience | string | 결제한 상품의 개수입니다.
+| writer | string | 호스트로 등록한 사람의 고유 id입니다.
+| name | string | 호스트로 등록한 사람의 이름입니다.
+| email | string | 호스트의 이메일입니다.
+| deposit | deposit | 호스트의 계좌 번호입니다.
+| food_nation | string | 호스트의 음식 스타일(한식, 중식, 일식, 양식)입니다.
+| description | string | 호스트에 대한 설명입니다.
+| image | Array | 호스트의 이미지입니다.
+
 
 **Response**
 ```json
