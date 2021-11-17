@@ -22,4 +22,4 @@
 
 - [Commit Convention](https://github.com/tTab1204/Cooking_project/wiki/Commit-Convention)
 
-- [Coding Convention]()
+- [Coding Convention](https://github.com/tTab1204/Cooking_project/wiki/Coding-Convention)
