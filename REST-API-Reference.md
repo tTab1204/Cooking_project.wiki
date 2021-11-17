@@ -315,7 +315,7 @@
 ```
 **[⬆ 맨 위로 가기](#)**
 
-### 호스트 상세 정보 조회 GET /hosts/hosts_by_id
+### 호스트 상세 정보 조회 GET /hosts/hosts_by_id/{hostId}&type=single
 
 | Parameter | Type | Description
 |--|--|--
