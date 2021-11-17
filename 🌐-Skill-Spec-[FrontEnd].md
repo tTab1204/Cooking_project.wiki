@@ -1,10 +1,11 @@
 # Skill Spec
 ## Framework, Library 선정 이유
 
-**1. React Framework: CRA(create-react-app)**
+**1. React Framework: CRA(create-react-app) without eject**
 
-- **현재 팀의 FE를 담당하는 팀원의 기술 기반은 앱이 아닌 '웹'이기 때문에**, 앱에서 사용하는 언어에 익숙하지 않아서 새로 <br />네이티브 혹은 크로스 플랫폼 언어를 배우는 데는 시간이 오래 걸릴 것으로 예상하였음.
-- 기한 안에 요구사항을 만족해야 하는 해커톤인 만큼, 익숙한 React로 진행하는 것이 좋을 것 같다고 판단하였음.
+- 처음 프로젝트를 시작 당시에는(21.04), 웹팩과 Next.js 대한 이해가 매우 부족했기 때문에 가장 익숙했던 CRA 방식을 채택했음. 
+- 후에 웹팩 커스터마이징을 공부한 뒤 eject는 하지 않고 웹팩 오버라이딩을 일부 진행함. eject를 사용하지 않아 기존 설정들을 신경쓰지 않고도 원하는 설정만 적용할 수 있어서 유지보수면이나 가독성 측면에서 좋다고 판단함.
+
 
 **2. Ant-design (Progressive Web App)**
 
