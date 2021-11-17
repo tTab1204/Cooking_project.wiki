@@ -102,7 +102,35 @@
 ```json
 {
   "loginSuccess" : true,
-  "userId" : user._id
+  "userId" : "60d580b4555b9d62107bce50",
+}
+```
+
+#### 권한 관리 POST /users/auth
+- 프론트에서 아이디, 비밀번호를 이용해 로그인합니다. 백엔드에서는 토큰을 클라이언트로 넘겨줍니다.
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| _id | string | 유저의 고유 id입니다.
+| isAdmin | boolean | 유저가 관리자인지 일반 유저인지를 판단합니다.
+| email | string | 유저의 이메일입니다.
+| name | string | 유저의 성입니다.
+| lastname | string | 유저의 이름입니다.
+| role | number | 유저의 역할입니다.
+| image | string | 유저의 이미지입니다.
+| isHost | number | 유저가 호스트인지 일반 유저인지를 판단합니다.
+| cart | Array | 유저의 장바구니입니다.
+| history | Array | 유저의 결제 내역입니다.
+
+
+
+**Response**
+```json
+{
+  "_id" : "60d580b4555b9d62107bce50",
+  "role" : 1,
+"role" : 1,
 }
 ```
 
