@@ -26,7 +26,7 @@
 ## events
 | Members | Descriptions |
 |--|--|
-| **POST** /events/upload-event | [이벤트 등록](#이벤트-등록-post-eventssupload-event) |
+| **POST** /events/upload-event | [이벤트 등록](#이벤트-등록-post-eventsupload-event) |
 | **POST** /events/show-events | [전체 이벤트 목록 조회](#전체-이벤트-목록-조회-post-eventsshow-events) | 
 | **GET** /events/events_by_id/{eventId}&type=single | [이벤트 상세 정보 조회](#이벤트-상세-정보-조회-get-eventsevents_by_id{eventId}&type=single) | 
 | **POST** /events/show-host-events | [특정 호스트의 이벤트 조회](#특정-호스트의-이벤트-조회-post-eventsshow-host-events) | 
