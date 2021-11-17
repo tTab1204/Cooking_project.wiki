@@ -12,7 +12,7 @@
 
 - [📜 API document](https://docs.google.com/spreadsheets/d/1GVCOOog0aMJQJciy1hxBU1nZg3VSCIUk/edit#gid=990061567)
 
-</details>
+
 
 ### 📚 Ground Rule
 
