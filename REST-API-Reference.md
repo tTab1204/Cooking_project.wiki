@@ -1,49 +1,26 @@
-**Show User**
+**회원 가입**
 ----
-  Returns json data about a single user.
-
 * **URL**
 
-  /users/:id
+  /users/register
 
 * **Method:**
 
-  `GET`
+  `POST`
   
-*  **URL Params**
+*  **Request Parameters**
 
-   **Required:**
- 
    `id=[integer]`
 
-* **Data Params**
-
-  None
-
-* **Success Response:**
+* **성공 시**
 
   * **Code:** 200 <br />
-    **Content:** `{ id : 12, name : "Michael Bloom" }`
- 
-* **Error Response:**
+    **Content:** `{ success: true }`
 
-  * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ error : "User doesn't exist" }`
-
-  OR
-
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "You are unauthorized to make this request." }`
-
-* **Sample Call:**
+* **Sample Call**
 
   ```javascript
-    $.ajax({
-      url: "/users/1",
-      dataType: "json",
-      type : "GET",
-      success : function(r) {
-        console.log(r);
-      }
-    });
+     const request = axios
+    .post(`${USER_SERVER}/register`, dataToSubmit)
+    .then(response => response.data);
   ```
