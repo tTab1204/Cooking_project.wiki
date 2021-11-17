@@ -1,4 +1,9 @@
-# users
+### users
+| Members | Descriptions |
+|--|--|
+| GET /users/register | [회원가입](#회원가입 POST /users/register) | 
+
+
 ## 회원가입 POST /users/register
 - 프론트에서 이메일, 비밀번호, 유저 성, 유저 이름, 유저 이미지를 보내줍니다.
 
