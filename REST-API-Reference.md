@@ -388,6 +388,44 @@
       "updatedAt": "2021-06-25T10:16:04.554+00:00",
   },
 ```
+
+### 전체 이벤트 목록 조회 POST /events/show-events
+- 전체 이벤트 목록을 조회합니다. request parameters로 키워드 또는 날짜가 있다면 이들에 따라 필터링된 값을 반환합니다.
+
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| term | string | 사용자가 검색한 키워드입니다.
+| search_date | string | 사용자가 검색한 날짜입니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "events" : [
+    0 : {
+      "_id" : "60d5ace44d36a66490a49a3a",
+      "images" : [
+        0 : "uploads/1624616152354_24778.LINE.jpg",
+        1 : "uploads/1624616158669_banh_mi.jpg",
+        2 : "uploads/1624616161035_vietnamese_coffee.jpg",
+      ],
+      "sold" : 1,
+      "writer" :  "60d580b4555b9d62107bce50",
+      "host" : "60d59adb07ce0211e0f49c31",
+      "name" : "Ramen with Vietnamese dishes",
+      "time" : "17:30",
+      "location" : "314, Hangang-daero, Yongsan-gu, Seoul",
+      "price" : 12000,
+      "description" : "** Please arrive at your designated times. All purchases are non-refundable. **",
+      "state": "valid",
+      "date": "2021-11-18",
+      "createdAt": "2021-06-25T10:16:04.554+00:00",
+      "updatedAt": "2021-06-25T10:16:04.554+00:00",
+    },
+  ],
+```
 **[⬆ 맨 위로 가기](#)**
 
 
