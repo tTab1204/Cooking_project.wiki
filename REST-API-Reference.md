@@ -1,6 +1,7 @@
 ## Apis
-| [users](#users)  | [hosts](#hosts) | [events](#events)  | [kitchens](#kitchens)  | [like](#like)  |[reviews](#reviews) | [follow](#follow) |
+| 유저 | 호스트 | 이벤트  | 부엌 | 좋아요  | 댓글 | 팔로우 |
 | :--------: | :--------: | :--------: | :--------: | :--------: |:--------: | :--------: |
+| [users](#users)  | [hosts](#hosts) | [events](#events)  | [kitchens](#kitchens)  | [like](#like)  |[reviews](#reviews) | [follow](#follow) |
 
 
 ## users
