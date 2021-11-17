@@ -6,7 +6,7 @@
 
 - [🛠 Skill Spec [BackEnd]](https://github.com/tTab1204/Cooking_project/wiki/%F0%9F%9B%A0-Skill-Spec-%5BBackEnd%5D)
 
-- [📁 디렉토리 구조]()
+- [📁 Directory Structure](https://github.com/tTab1204/Cooking_project/wiki/%F0%9F%93%81-Directory-Structure)
 
 - [📦 DataBase](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%93%A6-DataBase)
 
