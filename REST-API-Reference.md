@@ -89,4 +89,21 @@
 }
 ```
 
+#### 로그인 POST /users/login
+- 프론트에서 아이디, 비밀번호를 이용해 로그인합니다. 백엔드에서는 토큰을 클라이언트로 넘겨줍니다.
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| email | string | 유저의 이메일입니다.
+| password | string | 유저의 비밀번호입니다.
+
+**Response**
+```json
+{
+  "loginSuccess" : true,
+  "userId" : user._id
+}
+```
+
 **[⬆ 맨 위로 가기](#)**
