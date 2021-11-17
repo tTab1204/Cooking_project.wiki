@@ -18,5 +18,5 @@ import { Container } from './GlobalStyles'
 - 변수는 명사형으로 작성
 - 함수는 서술형으로 작성
 
-### eslint & prettier
+### prettier
 - 기본적인 코드 컨벤션은 prettier를 이용한다.
