@@ -8,16 +8,16 @@
  ┃ ┣ 📂hoc              # 고차 컴포넌트 (이용자 권한 설정 파일)
  ┃ ┣ 📂assets           # svg 이미지
  ┃ ┣ 📂_actions         # redux 타입, 액션 파일
- ┃ ┣ 📂_reducers         # redux 리듀서 파일
+ ┃ ┣ 📂_reducers        # redux 리듀서 파일
  ┃ ┣ 📂routes           # 페이지 라우트 파일
  ┃ ┣ 📂styles           # 프로젝트 스타일 관련
  ┃ ┣ 📂utils            # 유틸 함수
  ┃ ┣ 📂constants        # 상수 파일
- ┃ ┣ 📜App.js          # 기본 페이지 (라우팅)
- ┃ ┣ 📜index.js        # 리액트 렌더링 파일
+ ┃ ┣ 📜App.js           # 기본 페이지 (라우팅)
+ ┃ ┣ 📜index.js         # 리액트 렌더링 파일
  ┣ 📜package.json         
- ┣ 📜jsconfig.json       # 자바스크립트 설정 파일
- ┣ 📜setupProxy.js       # 프록시 설정을 위한 파일
+ ┣ 📜jsconfig.json        # 자바스크립트 설정 파일
+ ┣ 📜setupProxy.js        # 프록시 설정을 위한 파일
  ┣ 📜.config-overrides.js # 웹팩 설정 오버라이딩 파일
  
  📦server
