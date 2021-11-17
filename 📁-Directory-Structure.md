@@ -2,30 +2,23 @@
 
 ```
 📦client
- ┣ 📂cypress 
- ┃ ┣ 📂intergration     # cypress 테스트 코드
- ┃ ┣ 📂pulgins          # cypress 플러그인
  ┣ 📂public              # 정적 파일
  ┣ 📂src
  ┃ ┣ 📂components       # 리액트 컴포넌트
- ┃ ┣ 📂hoc              # 고차 컴포넌트
- ┃ ┣ 📂hooks            # 커스텀 훅
- ┃ ┣ 📂images           # svg 이미지
- ┃ ┣ 📂queries          # graphql 쿼리
- ┃ ┣ 📂reducers         # redux 액션 및 설정파일
- ┃ ┣ 📂routes           # 페이징 라우팅 컴포넌트
- ┃ ┣ 📂theme            # 프로젝트 스타일 관련
+ ┃ ┣ 📂hoc              # 고차 컴포넌트 (이용자 권한 설정 파일)
+ ┃ ┣ 📂assets           # svg 이미지
+ ┃ ┣ 📂_actions         # redux 타입, 액션 파일
+ ┃ ┣ 📂_reducers         # redux 리듀서 파일
+ ┃ ┣ 📂routes           # 페이지 라우트 파일
+ ┃ ┣ 📂styles           # 프로젝트 스타일 관련
  ┃ ┣ 📂utils            # 유틸 함수
- ┃ ┣ 📜apollo.ts        # apollo client 설정 파일
- ┃ ┣ 📜App.tsx          # 기본 페이지 (라우팅)
- ┃ ┣ 📜index.tsx        # 리액트 렌더링 파일
- ┣ 📜.eslintrc.js        # eslint 설정 파일
- ┣ 📜.prettierrc         # prettier 설정 파일
- ┣ 📜codegen.yml         # schema 생성 설정 파일
- ┣ 📜cypress.json        # cypress 설정 파일
- ┣ 📜pakage.json         
- ┣ 📜tsconfig.json       # 타입스크립트 설정 파일
- ┣ 📜tsconfig.paths.json # 타입스크립트 경로 설정 파일
+ ┃ ┣ 📂constants        # 상수 파일
+ ┃ ┣ 📜App.js          # 기본 페이지 (라우팅)
+ ┃ ┣ 📜index.js        # 리액트 렌더링 파일
+ ┣ 📜package.json         
+ ┣ 📜jsconfig.json       # 자바스크립트 설정 파일
+ ┣ 📜setupProxy.js       # 프록시 설정을 위한 파일
+ ┣ 📜.config-overrides.js # 웹팩 설정 오버라이딩 파일
  
  📦server
  ┃ ┣ 📂__test__          # 테스트 코드
