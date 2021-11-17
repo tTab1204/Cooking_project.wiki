@@ -41,7 +41,15 @@
 ### like
 | Members | Descriptions |
 |--|--|
-| **POST** /users/register | [회원가입](#회원가입-post-usersregister) | 
+| **POST** /like/number-of-likes| [특정 호스트 또는 댓글의 좋아요 개수 조회](#특정-호스트-또는-댓글의-좋아요-개수-조회-post-likenumber-of-likes) | 
+| **POST** /like/liked| [특정 호스트  또는 댓글의 좋아요 여부 확인](#특정-호스트-또는-댓글의-좋아요-여부-확인-post-likeliked) | 
+| **POST** /like/number-of-dislikes| [특정 호스트 또는 댓글의 싫어요 개수 조회](#특정-호스트-또는-댓글의-싫어요-개수-조회-post-likenumber-of-dislikes) | 
+| **POST** /like/disliked| [특정 호스트 또는 댓글의 싫어요 여부 확인](#특정-호스트-또는-댓글의-싫어요-여부-확인-post-likedisliked) | 
+| **POST** /like/up-like| [특정 호스트 또는 댓글에 좋아요 추가](#특정-호스트-또는-댓글에-좋아요-추가-post-likeup-like) | 
+| **POST** /like/up-dislike| [특정 호스트 또는 댓글에 싫어요 추가](#특정-호스트-또는-댓글에-싫어요-추가-post-likeup-dislike) | 
+| **POST** /like/un-like| [특정 호스트 또는 댓글의 좋아요 삭제](#특정-호스트-또는-댓글에-좋아요-삭제-post-likeun-like) | 
+| **POST** /like/un-dislike| [특정 호스트 또는 댓글에 싫어요 삭제](#특정-호스트-또는-댓글에-싫어요-삭제-post-likeun-dislike) | 
+
 
 ### reviews
 | Members | Descriptions |
