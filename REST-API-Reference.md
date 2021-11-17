@@ -1,9 +1,9 @@
-### Apis
+## Apis
 | [users](#users)  | [hosts](#hosts) | [events](#events)  | [kitchens](#kitchens)  | [like](#like)  |[reviews](#reviews) | [follow](#follow) |
 | :--------: | :--------: | :--------: | :--------: | :--------: |:--------: | :--------: |
 
 
-### users
+## users
 | Members | Descriptions |
 |--|--|
 | **POST** /users/register | [회원가입](#회원가입-post-usersregister) | 
@@ -15,7 +15,7 @@
 | **POST** /users/payment-success| [결제 성공](#결제-성공-post-userspayment-success ) | 
 
 
-### hosts
+## hosts
 | Members | Descriptions |
 |--|--|
 | **POST** /hosts/become-a-host| [호스트 등록하기](#호스트-등록하기-post-hostsbecome-a-host) | 
@@ -23,7 +23,7 @@
 | **GET** /hosts/hosts_by_id/{hostId}&type=single | [호스트 상세 정보 조회](#호스트-상세-정보-조회-get-hostshosts_by_id{hostId}&type=single) | 
 
 
-### events
+## events
 | Members | Descriptions |
 |--|--|
 | **POST** /events/upload-event | [이벤트 등록](#이벤트-등록-post-hostsupload-event) |
@@ -31,14 +31,14 @@
 | **GET** /events/events_by_id/{eventId}&type=single | [이벤트 상세 정보 조회](#이벤트-상세-정보-조회-get-eventsevents_by_id{eventId}&type=single) | 
 | **POST** /events/show-host-events | [특정 호스트의 이벤트 조회](#특정-호스트의-이벤트-조회-post-hostsshow-host-events) | 
 
-### kitchens
+## kitchens
 | Members | Descriptions |
 |--|--|
 | **POST** /kitchens/upload-kitchen | [부엌 등록](#부엌-등록-post-kitchensupload-kitchen) |
 | **GET** /kitchens/show-kitchens | [전체 부엌 목록 조회](#전체-부엌-목록-조회-get-kitchensshow-kitchens) |
 | **GET** /kitchens/kitchens_by_id/{kitchenId}&type=single | [부엌 상세 정보 조회](#부엌-상세-정보-조회-get-kitchenskitchens_by_id{kitchenId}&type=single) | 
 
-### like
+## like
 | Members | Descriptions |
 |--|--|
 | **POST** /like/number-of-likes| [특정 호스트 또는 댓글의 좋아요 개수 조회](#특정-호스트-또는-댓글의-좋아요-개수-조회-post-likenumber-of-likes) | 
@@ -51,7 +51,7 @@
 | **POST** /like/un-dislike| [특정 호스트 또는 댓글에 싫어요 삭제](#특정-호스트-또는-댓글에-싫어요-삭제-post-likeun-dislike) | 
 
 
-### reviews
+## reviews
 | Members | Descriptions |
 |--|--|
 | **POST** /reviews/save-review | [댓글 등록](#댓글-등록-post-reviewssave-review) | 
@@ -59,7 +59,7 @@
 | **POST** /reviews/correct-review | [댓글 수정](#댓글-수정-post-reviewscorrect-review) |  
 | **POST** /reviews/delete-review | [댓글 삭제](#댓글-삭제-post-reviewsdelete-review) |  
 
-### follow
+## follow
 | Members | Descriptions |
 |--|--|
 | **POST** /follow/follow-number| [특정 호스트에 대한 팔로우 개수 조회](#특정-호스트에-대한-팔로우-개수-조회-post-followfollow-number) | 
@@ -69,7 +69,7 @@
 | **POST** /follow/addFollow| [특정 호스트에 대해 팔로우 추가](#특정-호스트에-대해-팔로우우-추가-post-followaddFollow) | 
 
 
-#### 회원가입 POST /users/register
+### 회원가입 POST /users/register
 - 프론트에서 이메일, 비밀번호, 유저 성, 유저 이름, 유저 이미지를 보내줍니다.
 
 **Request parameters**
@@ -89,7 +89,7 @@
 }
 ```
 
-#### 로그인 POST /users/login
+### 로그인 POST /users/login
 - 프론트에서 아이디, 비밀번호를 이용해 로그인합니다. 백엔드에서는 토큰을 클라이언트로 넘겨줍니다.
 
 **Request parameters**
@@ -106,7 +106,7 @@
 }
 ```
 
-#### 권한 관리 GET /users/auth
+### 권한 관리 GET /users/auth
 - 관리자인지 아닌지 판별하는 api입니다.
 
 **Request parameters**
@@ -156,7 +156,7 @@
 }
 ```
 
-#### 로그 아웃 GET /users/logout
+### 로그 아웃 GET /users/logout
 
 **Response**
 ```json
@@ -182,7 +182,7 @@
 }
 ```
 
-#### 장바구니 상품 삭제 POST /users/remove-cart-item
+### 장바구니 상품 삭제 POST /users/remove-cart-item
 - 카트 안의 상품을 삭제합니다. 삭제한 뒤 업데이트 된 카트 배열과 삭제한 상품 정보를 반환합니다.
 
 **Response**
