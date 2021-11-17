@@ -1,3 +1,8 @@
+### Apis
+| [users](#users)  | [hosts](#hosts) | [events](#events)  | [kitchens](#kitchens)  | [like](#like)  |[reviews](#reviews) | [follow](#follows) |
+| :--------: | :--------: | :--------: | :--------: | :--------: |:--------: | :--------: |
+
+
 ### users
 | Members | Descriptions |
 |--|--|
@@ -24,7 +29,7 @@
 |--|--|
 | **POST** /users/register | [회원가입](#회원가입-POST-/users/register) | 
 
-### review
+### reviews
 | Members | Descriptions |
 |--|--|
 | **POST** /users/register | [회원가입](#회원가입-POST-/users/register) | 
