@@ -4,6 +4,7 @@
 📦client
  ┣ 📂public              # 정적 파일
  ┣ 📂src
+ ┃ ┣ 📂pages            # 페이지
  ┃ ┣ 📂components       # 리액트 컴포넌트
  ┃ ┣ 📂hoc              # 고차 컴포넌트 (이용자 권한 설정 파일)
  ┃ ┣ 📂assets           # 이미지, 아이콘
