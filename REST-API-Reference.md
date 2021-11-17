@@ -19,7 +19,7 @@
 | Members | Descriptions |
 |--|--|
 | **POST** /hosts/become-a-host| [호스트 등록하기](#호스트-등록하기-post-hostsbecome-a-host) | 
-| **GET** /hosts/showHosts| [전체 호스트 목록 조회](#전체-호스트-목록-조회-post-hostsshowHosts) | 
+| **GET** /hosts/showHosts| [전체 호스트 목록 조회](#전체-호스트-목록-조회-get-hostsshowHosts) | 
 | **GET** /hosts/hosts_by_id/{hostId}&type=single | [호스트 상세 정보 조회](#호스트-상세-정보-조회-get-hostshosts_by_id{hostId}&type=single) | 
 
 
