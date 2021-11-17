@@ -316,12 +316,13 @@
 **[⬆ 맨 위로 가기](#)**
 
 ### 호스트 상세 정보 조회 GET /hosts/hosts_by_id/{hostId}&type=single
+- 특정 호스트의 상세 정보를 반환합니다.
 
 | Parameter | Type | Description
 |--|--|--
 | hostId (query string) | string | 호스트의 고유 id입니다.
 
-- 특정 호스트의 상세 정보를 반환합니다.
+
 
 **Response**
 ```json
@@ -340,6 +341,52 @@
        "createdAt": "2021-06-25T10:16:04.554+00:00",
        "updatedAt": "2021-06-25T10:16:04.554+00:00",  
      },
+```
+**[⬆ 맨 위로 가기](#)**
+
+### 이벤트 등록 POST /events/upload-event
+- 이벤트를 등록합니다.
+
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| writer | string | 이벤트를 등록한 사람의 고유 id입니다.
+| host | string | 이벤트를 주최한 호스트의 고유 id입니다.
+| name | string | 이벤트 이름입니다.
+| time | string | 이벤트 시작 시간입니다.
+| location | string | 이벤트 장소 정보입니다.
+| price | number | 이벤트 가격입니다.
+| description | string | 이벤트에 대한 설명입니다.
+| state | string | 현재 이벤트가 유효한 상태인지 판단합니다.
+| date | string | 이벤트의 날짜입니다.
+| images | string | 이벤트를 소개합니다.
+
+
+**Response**
+```json
+{
+  "success" : true,
+  "doc" : {
+      "_id" : "60d5ace44d36a66490a49a3a",
+      "images" : [
+        0 : "uploads/1624616152354_24778.LINE.jpg",
+        1 : "uploads/1624616158669_banh_mi.jpg",
+        2 : "uploads/1624616161035_vietnamese_coffee.jpg",
+      ],
+      "sold" : 1,
+      "writer" :  "60d580b4555b9d62107bce50",
+      "host" : "60d59adb07ce0211e0f49c31",
+      "name" : "Ramen with Vietnamese dishes",
+      "time" : "17:30",
+      "location" : "314, Hangang-daero, Yongsan-gu, Seoul",
+      "price" : 12000,
+      "description" : "** Please arrive at your designated times. All purchases are non-refundable. **",
+      "state": "valid",
+      "date": "2021-11-18",
+      "createdAt": "2021-06-25T10:16:04.554+00:00",
+      "updatedAt": "2021-06-25T10:16:04.554+00:00",
+  },
 ```
 **[⬆ 맨 위로 가기](#)**
 
