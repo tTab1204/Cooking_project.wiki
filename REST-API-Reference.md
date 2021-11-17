@@ -106,8 +106,8 @@
 }
 ```
 
-#### 권한 관리 POST /users/auth
-- 프론트에서 아이디, 비밀번호를 이용해 로그인합니다. 백엔드에서는 토큰을 클라이언트로 넘겨줍니다.
+#### 권한 관리 GET /users/auth
+- 관리자인지 아닌지 판별하는 api입니다.
 
 **Request parameters**
 | Parameter | Type | Description
@@ -153,6 +153,69 @@
   "image" : "http://gravatar.com/avatar/1624604852?d=identicon",
   "token" : "eyJhbGciOiJIUzI1NiJ9.NjBkNTgwYjQ1NTViOWQ2MjEwN2JjZTUw.Ks8ZJhw4SZ_td7Rj_rMoOjivPl6WgBHqUAGJvkaITj",
   "tokenExp" : "1637115983322",
+}
+```
+
+#### 로그 아웃 GET /users/logout
+
+**Response**
+```json
+{
+  "success" : true,
+}
+```
+
+#### 장바구니 상품 추가 POST /users/add-to-cart
+- 카트에 상품을 추가합니다. 만약 이미 카트 안에 있는 상품이라면 상품의 수량을 업데이트 합니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "cart" : [
+    {
+      "id" : "60d5ace44d36a66490a49a3a",
+      "quantity": 3,
+      "date": "1637112455241",
+    },
+  ],
+}
+```
+
+#### 장바구니 상품 삭제 POST /users/remove-cart-item
+- 카트 안의 상품을 삭제합니다. 삭제한 뒤 업데이트 된 카트 배열과 삭제한 상품 정보를 반환합니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "eventInfo" : {
+      "_id" : "60d5ace44d36a66490a49a3a",
+      "images" : [
+        0 : "uploads/1624616152354_24778.LINE.jpg",
+        1 : "uploads/1624616158669_banh_mi.jpg",
+        2 : "uploads/1624616161035_vietnamese_coffee.jpg",
+      ],
+      "sold" : 1,
+      "writer" :  "60d580b4555b9d62107bce50",
+      "host" : "60d59adb07ce0211e0f49c31",
+      "name" : "Ramen with Vietnamese dishes",
+      "time" : "17:30",
+      "location" : "314, Hangang-daero, Yongsan-gu, Seoul",
+      "price" : 12000,
+      "description" : "** Please arrive at your designated times. All purchases are non-refundable. **",
+      "state": "valid",
+      "date": "2021-11-18",
+      "createdAt": "2021-06-25T10:16:04.554+00:00",
+      "updatedAt": "2021-06-25T10:16:04.554+00:00",
+  },
+  "cart" : [
+    {
+      "id" : "60d5ace44d36a66490a49a3a",
+      "quantity": 3,
+      "date": "1637112455241",
+    },
+  ],
 }
 ```
 
