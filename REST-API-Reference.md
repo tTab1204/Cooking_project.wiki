@@ -361,7 +361,7 @@
 | description | string | 이벤트에 대한 설명입니다.
 | state | string | 현재 이벤트가 유효한 상태인지 판단합니다.
 | date | string | 이벤트의 날짜입니다.
-| images | string | 이벤트를 소개합니다.
+| images | string | 이벤트의 이미지들입니다.
 
 
 **Response**
@@ -508,7 +508,13 @@
 **Request parameters**
 | Parameter | Type | Description
 |--|--|--
-| hostId | string | 특정 호스트의 고유 id입니다.
+| writer | string | 부엌을 등록한 사람의 고유 id입니다.
+| name | string | 부엌 이름입니다.
+| email | string | 부엌을 등록한 사람의 이메일입니다.
+| address | string | 부엌의 주소 정보입니다.
+| capacity | number | 부엌의 최대 이용 인원입니다.
+| rent_price | number | 부엌의 대여 가격입니다.
+| description | string | 부엌에 대한 설명입니다.
 
 **Response**
 ```json
@@ -521,7 +527,7 @@
         0 : "uploads/1624616152354_MAIN_kitchen.jpg",
         1 : "uploads/1624616158669_Detail_kitchen.jpg",
         2 : "uploads/1624616158669_Detail_kitchen2.jpg",
-        // ...
+        3 : "uploads/1624616158669_Detail_kitchen3.jpg",
       ],
       "name" : "ChoCho's",
       "email" :  "ken1204@naver.com",
