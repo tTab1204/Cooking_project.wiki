@@ -5,7 +5,7 @@
 - 절대 경로를 사용하는 모듈과 상대 경로를 사용하는 모듈을 구분한다. 같은 디렉토리 내에 파일이 존재하는 경우를 제외하면 모두 절대 경로를 사용한다.
 ```javascript
 import { color } from 'styles/Theme';
-import { Container } from './GlobalStyles'
+import { Container } from './GlobalStyles' // 스타일 컴포넌트인 Container
 ```
 
 ### 변수, 함수, 클래스 명명 규칙
