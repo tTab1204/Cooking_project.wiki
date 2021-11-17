@@ -25,6 +25,7 @@
  ┃ ┣ 📂models         # mongoose models
  ┃ ┣ 📂middleware     # 관리자 인증 설정 (auth)
  ┃ ┣ 📜index.js       # db, 서버 실행 파일   
+
 📦uploads 사용자가 업로드한 이미지, 비디오 파일 등을 보관하기 위한 폴더
 ```
 
