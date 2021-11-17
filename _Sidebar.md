@@ -16,10 +16,10 @@
 
 ### 📚 Ground Rule
 
-- [Team Rule](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%93%95-Team-Rule)
+- [Team Rule]()
 
-- [GitHub Rule](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%98%BAGithub-Rule)
+- [GitHub Rule](https://github.com/tTab1204/Cooking_project/wiki/GitHub-Rule)
 
-- [Commit Convention](https://github.com/Team-Wordi/Wordi/wiki/%E2%9C%8B-Commit-Convention)
+- [Commit Convention]()
 
-- [Coding Convention](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB-Coding-Convention)
+- [Coding Convention]()
