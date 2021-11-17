@@ -27,14 +27,16 @@
 | Members | Descriptions |
 |--|--|
 | **POST** /events/upload-event | [이벤트 등록](#이벤트-등록-post-hostsupload-event) |
-| **POST** /events/show-events | [이벤트 조회](#이벤트-조회-post-hostsshow-events) | 
+| **POST** /events/show-events | [전체 이벤트 목록 조회](#전체-이벤트-목록-조회-post-hostsshow-events) | 
 | **GET** /events/events_by_id/{eventId}&type=single | [이벤트 상세 정보 조회](#이벤트-상세-정보-조회-get-eventsevents_by_id{eventId}&type=single) | 
 | **POST** /events/show-host-events | [특정 호스트의 이벤트 조회](#특정-호스트의-이벤트-조회-post-hostsshow-host-events) | 
 
 ### kitchens
 | Members | Descriptions |
 |--|--|
-| **POST** /users/register | [회원가입](#회원가입-post-usersregister) | 
+| **POST** /kitchens/upload-kitchen | [부엌 등록](#부엌-등록-post-kitchensupload-kitchen) |
+| **GET** /kitchens/show-kitchens | [전체 부엌 목록 조회](#전체-부엌-목록-조회-get-kitchensshow-kitchens) |
+| **GET** /kitchens/kitchens_by_id/{kitchenId}&type=single | [부엌 상세 정보 조회](#부엌-상세-정보-조회-get-kitchenskitchens_by_id{kitchenId}&type=single) | 
 
 ### like
 | Members | Descriptions |
