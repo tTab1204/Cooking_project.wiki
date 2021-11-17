@@ -9,7 +9,7 @@
 | **POST** /users/register | [회원가입](#회원가입-post-usersregister) | 
 | **POST** /users/login | [로그인](#로그인-post-userslogin ) | 
 | **GET** /users/auth | [권한 관리](#권한-관리-get-usersauth ) | 
-| **GET** /users/logout| [로그 아웃](#로그-아웃-get-userlogout) | 
+| **GET** /users/logout| [로그 아웃](#로그-아웃-get-userslogout) | 
 | **POST** /users/add-to-cart| [장바구니 상품 추가](#장바구니-상품-추가-post-usersadd-to-cart ) | 
 | **POST** /users/remove-cart-item| [장바구니 상품 삭제](#장바구니-상품-삭제-post-usersremove-cart-item ) | 
 | **POST** /users/payment-success| [결제 성공](#결제-성공-post-userspayment-success ) | 
