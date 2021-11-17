@@ -500,7 +500,38 @@
   ],
   1: ["..."]
 ```
+**[⬆ 맨 위로 가기](#)**
 
+### 부엌 등록 POST /kitchens/upload-kitchen
+- 이벤트를 진행할 부엌 또는 대여해줄 부엌을 등록합니다. 해당 부엌을 반환합니다.
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| hostId | string | 특정 호스트의 고유 id입니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "kitchen" : 
+    0 : {
+      "_id" : "60d5ace44d36a66490a49a3a",
+      "images" : [
+        0 : "uploads/1624616152354_MAIN_kitchen.jpg",
+        1 : "uploads/1624616158669_Detail_kitchen.jpg",
+        2 : "uploads/1624616158669_Detail_kitchen2.jpg",
+        // ...
+      ],
+      "name" : "ChoCho's",
+      "email" :  "ken1204@naver.com",
+      "address" : "314, Hangang-daero, Yongsan-gu, Seoul",
+      "capacity" : 5,
+      "rent_price" : 20000,
+      "description" : "In Seoul with good accessibility.",
+      "createdAt": "2021-06-25T10:16:04.554+00:00",
+      "updatedAt": "2021-06-25T10:16:04.554+00:00",
+    },
 ```
 **[⬆ 맨 위로 가기](#)**
 
