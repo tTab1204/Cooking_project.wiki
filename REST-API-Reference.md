@@ -195,7 +195,7 @@
 **Request parameters**
 | Parameter | Type | Description
 |--|--|--
-| eventId | string | 추가한 상품(=이벤트) id입니다.
+| eventId | string | 삭제한 상품(=이벤트) id입니다.
 
 
 **Response**
@@ -238,10 +238,10 @@
 **Request parameters**
 | Parameter | Type | Description
 |--|--|--
-| eventId | string | 추가한 상품(=이벤트) id입니다.
-| eventId | string | 추가한 상품(=이벤트) id입니다.
-| eventId | string | 추가한 상품(=이벤트) id입니다.
-| quantity | number | 추가한 상품의 개수입니다.
+| eventId | string | 결제한 상품(=이벤트) id입니다.
+| name | string | 결제한 상품(=이벤트)의 이름입니다.
+| price | number | 결제한 상품(=이벤트)의 가격입니다.
+| quantity | number | 결제한 상품의 개수입니다.
 
 **Response**
 ```json
