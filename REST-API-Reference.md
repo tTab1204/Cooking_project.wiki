@@ -54,7 +54,10 @@
 ### reviews
 | Members | Descriptions |
 |--|--|
-| **POST** /users/register | [회원가입](#회원가입-post-usersregister) | 
+| **POST** /reviews/save-review | [댓글 등록](#댓글-등록-post-reviewssave-review) | 
+| **POST** /reviews/show-review | [특정 호스트에 대한 댓글 목록 조회](#특정-호스트에-대한-댓글-목록-조회-post-reviewsshow-review) |
+| **POST** /reviews/correct-review | [댓글 수정](#댓글-수정-post-reviewscorrect-review) |  
+| **POST** /reviews/delete-review | [댓글 삭제](#댓글-삭제-post-reviewsdelete-review) |  
 
 ### follow
 | Members | Descriptions |
