@@ -18,7 +18,6 @@
 - javascript 파일 내에서 스타일을 관리할 수 있도록 해주는 라이브러리 (CSS-in-JS)
 - React에서 props를 활용한 조건부 스타일링 가능
 - CSS를 컴포넌트화 할 수 있어 스타일시트의 파일을 유지보수 할 필요가 없음.
-- 상세 선정 이유 링크: [https://velog.io/@ken1204/styled-components-선정의-이유](https://velog.io/@ken1204/styled-components-%EC%84%A0%EC%A0%95%EC%9D%98-%EC%9D%B4%EC%9C%A0)
 
 **5. prettier**
 - prettier: 코드 컨벤션 및 스타일 설정
