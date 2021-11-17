@@ -130,8 +130,29 @@
 {
   "_id" : "60d580b4555b9d62107bce50",
   "role" : 1,
-  "role" : 1,
-  "role" : 1,
+  "host" : 1,
+  "cart" : [
+    {
+      "id" : "60d5ace44d36a66490a49a3a",
+      "quantity": 3,
+      "date": "1637112455241",
+    },
+  ],
+  "history" : [
+    {
+      "id" : "60d5a8d06ddc9c5e54149b2c",
+      "dateOfBuy": "1624616243153",
+      "name": "Sushi+Japanese Cuisine with Tanabe",
+      "price": 15000,
+      "quantity": 1,
+    },
+  ],
+  "email" : "ken1204@naver.com",
+  "password" : "$2a$10$R3M7jUi5FIOv4chewB2l3OgMExEJ1vxJNW9dG1EuzP1Mnhfy3qp8C",
+  "name" : "Ju Young",
+  "image" : "http://gravatar.com/avatar/1624604852?d=identicon",
+  "token" : "eyJhbGciOiJIUzI1NiJ9.NjBkNTgwYjQ1NTViOWQ2MjEwN2JjZTUw.Ks8ZJhw4SZ_td7Rj_rMoOjivPl6WgBHqUAGJvkaITj",
+  "tokenExp" : "1637115983322",
 }
 ```
 
