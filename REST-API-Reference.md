@@ -27,8 +27,9 @@
 | Members | Descriptions |
 |--|--|
 | **POST** /events/upload-event | [이벤트 등록](#이벤트-등록-post-hostsupload-event) |
-| **POST** /events/show-events | [이벤트 조회](#이벤트-등록-post-hostsshow-events) | 
+| **POST** /events/show-events | [이벤트 조회](#이벤트-조회-post-hostsshow-events) | 
 | **GET** /events/events_by_id/{eventId}&type=single | [이벤트 상세 정보 조회](#이벤트-상세-정보-조회-get-eventsevents_by_id{eventId}&type=single) | 
+| **POST** /events/show-host-events | [특정 호스트의 이벤트 조회](#특정-호스트의-이벤트-조회-post-hostsshow-host-events) | 
 
 ### kitchens
 | Members | Descriptions |
