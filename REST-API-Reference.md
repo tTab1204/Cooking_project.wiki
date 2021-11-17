@@ -8,7 +8,7 @@
 |--|--|
 | **POST** /users/register | [회원가입](#회원가입-POST-/users/register) | 
 | **POST** /users/login | [로그인](#로그인-POST-/users/login ) | 
-| **POST** /users/auth | [권한 관리](#권한-관리-POST-/users/auth ) | 
+| **GET** /users/auth | [권한 관리](#권한-관리-GET-/users/auth ) | 
 
 
 ### hosts
