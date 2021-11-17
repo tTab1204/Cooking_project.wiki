@@ -168,6 +168,13 @@
 #### 장바구니 상품 추가 POST /users/add-to-cart
 - 카트에 상품을 추가합니다. 만약 이미 카트 안에 있는 상품이라면 상품의 수량을 업데이트 합니다.
 
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| eventId | string | 추가한 상품(=이벤트) id입니다.
+| quantity | number | 추가한 상품의 개수입니다.
+
+
 **Response**
 ```json
 {
@@ -183,7 +190,14 @@
 ```
 
 ### 장바구니 상품 삭제 POST /users/payment-success
-- 상품을 결제합니다. 결제된 상품은 카트에서 삭제되고, 업데이트된 카트 정보를 반환합니다. 결제 내역을 유저 정보에
+- 상품을 결제합니다. 결제된 상품은 카트에서 삭제되고, 업데이트된 카트 정보를 반환합니다. 결제 내역을 유저 정보에 저장합니다.
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| eventId | string | 추가한 상품(=이벤트) id입니다.
+
+
 **Response**
 ```json
 {
@@ -221,11 +235,39 @@
 ### 결제 성공 POST /users/payment-success
 - 결제가 성공하면 결제 정보를 history 필드에 저장합니다. 결제 후 카트는 비워집니다.
 
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| eventId | string | 추가한 상품(=이벤트) id입니다.
+| eventId | string | 추가한 상품(=이벤트) id입니다.
+| eventId | string | 추가한 상품(=이벤트) id입니다.
+| quantity | number | 추가한 상품의 개수입니다.
+
 **Response**
 ```json
 {
   "success" : true,
   "cart" : [],
+}
+```
+
+### 호스트 등록하기 POST /hosts/become-a-host
+- 호스트가 되기를 원하는 유저를 호스트로 등록합니다. 호스트 정보를 반환합니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "_id" : "60d58464c760016778daa8cf",
+  "writer" :  "60d580b4555b9d62107bce50",
+  "name" : "Ju Young",
+  "email" : "ken1204@naver.com",
+  "kitchen_experience" : "More than a year",
+  "deposit" : "000-0000-0000",
+  "food_nation" : "Western",
+  "description" : "One of the best chef in the world.",
+  "createdAt": "2021-06-25T10:16:04.554+00:00",
+  "updatedAt": "2021-06-25T10:16:04.554+00:00",  
 }
 ```
 
