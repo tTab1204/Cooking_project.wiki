@@ -37,7 +37,7 @@
 |--|--|
 | **POST** /kitchens/upload-kitchen | [부엌 등록](#부엌-등록-post-kitchensupload-kitchen) |
 | **GET** /kitchens/show-kitchens | [전체 부엌 목록 조회](#전체-부엌-목록-조회-get-kitchensshow-kitchens) |
-| **GET** /kitchens/kitchens_by_id/{kitchenId}&type=single | [부엌 상세 정보 조회](#부엌-상세-정보-조회-get-kitchenskitchens_by_id{kitchenId}&type=single) | 
+| **GET** /kitchens/kitchens_by_id/{kitchenId}&type=single | [부엌 상세 정보 조회](#부엌-상세-정보-조회-get-kitchenskitchens_by_idkitchenidtypesingle) | 
 
 ## like
 | Members | Descriptions |
