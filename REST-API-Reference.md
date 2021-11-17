@@ -1,7 +1,7 @@
 ### users
 | Members | Descriptions |
 |--|--|
-| **POST** /users/register | [회원가입](#회원가입 POST /users/register) | 
+| **POST** /users/register | [회원가입](#회원가입-POST-/users/register) | 
 
 
 ### hosts
