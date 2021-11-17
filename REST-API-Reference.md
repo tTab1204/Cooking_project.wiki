@@ -260,6 +260,16 @@
 ### 호스트 등록하기 POST /hosts/become-a-host
 - 호스트가 되기를 원하는 유저를 호스트로 등록합니다. 호스트 정보를 반환합니다.
 
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| writer | string | 결제한 상품(=이벤트) id입니다.
+| name | string | 결제한 상품(=이벤트)의 이름입니다.
+| email | string | 결제한 상품(=이벤트)의 가격입니다.
+| kitchen_experience | string | 결제한 상품의 개수입니다.
+| kitchen_experience | string | 결제한 상품의 개수입니다.
+| kitchen_experience | string | 결제한 상품의 개수입니다.
+
 **Response**
 ```json
 {
@@ -275,6 +285,31 @@
   "createdAt": "2021-06-25T10:16:04.554+00:00",
   "updatedAt": "2021-06-25T10:16:04.554+00:00",  
 }
+```
+**[⬆ 맨 위로 가기](#)**
+
+### 전체 호스트 목록 조회 GET /hosts/showHosts
+- 전체 호스트 목록을 반환합니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "hosts" : [
+    0: 
+     {
+       "_id" : "60d58464c760016778daa8cf",
+       "writer" :  "60d580b4555b9d62107bce50",
+       "name" : "Ju Young",
+       "email" : "ken1204@naver.com",
+       "kitchen_experience" : "More than a year",
+       "deposit" : "000-0000-0000",
+       "food_nation" : "Western",
+       "description" : "One of the best chef in the world.",
+       "createdAt": "2021-06-25T10:16:04.554+00:00",
+       "updatedAt": "2021-06-25T10:16:04.554+00:00",  
+     },
+  ]
 ```
 **[⬆ 맨 위로 가기](#)**
 
