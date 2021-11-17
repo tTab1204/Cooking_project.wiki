@@ -14,7 +14,7 @@ import { Container } from './GlobalStyles'
     - 외 &rarr; `cammelCase`
 - 상수 &rarr; `SNAKE_CASE`
 - 함수 및 변수 &rarr; `cammelCase`
-- 컴포넌트 &rarr; `PascalCase`
+- 컴포넌트, 스타일 컴포넌트 &rarr; `PascalCase`
 - 변수는 명사형으로 작성
 - 함수는 서술형으로 작성
 
