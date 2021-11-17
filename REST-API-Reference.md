@@ -315,5 +315,33 @@
 ```
 **[⬆ 맨 위로 가기](#)**
 
+### 호스트 상세 정보 조회 GET /hosts/hosts_by_id
+
+| Parameter | Type | Description
+|--|--|--
+| hostId (query string) | string | 호스트의 고유 id입니다.
+
+- 특정 호스트의 상세 정보를 반환합니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "host" : 
+     {
+       "_id" : "60d58464c760016778daa8cf",
+       "writer" :  "60d580b4555b9d62107bce50",
+       "name" : "Ju Young",
+       "email" : "ken1204@naver.com",
+       "kitchen_experience" : "More than a year",
+       "deposit" : "000-0000-0000",
+       "food_nation" : "Western",
+       "description" : "One of the best chef in the world.",
+       "createdAt": "2021-06-25T10:16:04.554+00:00",
+       "updatedAt": "2021-06-25T10:16:04.554+00:00",  
+     },
+```
+**[⬆ 맨 위로 가기](#)**
+
 
 **[⬆ 맨 위로 가기](#)**
