@@ -18,32 +18,35 @@
 ### hosts
 | Members | Descriptions |
 |--|--|
-| **POST** /users/register | [회원가입](#회원가입-POST-/users/register) | 
+| **POST** /hosts/become-a-host| [호스트 등록하기](#호스트-등록하기-post-hostsbecome-a-host) | 
+| **GET** /hosts/showHosts| [전체 호스트 목록 조회](#전체-호스트-목록-조회-post-hostsshowHosts) | 
+| **GET** /hosts/hosts_by_id/{hostId}&type=single | [호스트 상세 정보 조회](#호스트-상세-정보-조회-get-hostshosts_by_id{hostId}&type=single) | 
+
 
 ### events
 | Members | Descriptions |
 |--|--|
-| **POST** /users/register | [회원가입](#회원가입-POST-/users/register) | 
+| **POST** /users/register | [회원가입](#회원가입-post-usersregister) | 
 
 ### kitchens
 | Members | Descriptions |
 |--|--|
-| **POST** /users/register | [회원가입](#회원가입-POST-/users/register) | 
+| **POST** /users/register | [회원가입](#회원가입-post-usersregister) | 
 
 ### like
 | Members | Descriptions |
 |--|--|
-| **POST** /users/register | [회원가입](#회원가입-POST-/users/register) | 
+| **POST** /users/register | [회원가입](#회원가입-post-usersregister) | 
 
 ### reviews
 | Members | Descriptions |
 |--|--|
-| **POST** /users/register | [회원가입](#회원가입-POST-/users/register) | 
+| **POST** /users/register | [회원가입](#회원가입-post-usersregister) | 
 
 ### follow
 | Members | Descriptions |
 |--|--|
-| **POST** /users/register | [회원가입](#회원가입-POST-/users/register) |
+| **POST** /users/register | [회원가입](#회원가입-post-usersregister) | 
 
 #### 회원가입 POST /users/register
 - 프론트에서 이메일, 비밀번호, 유저 성, 유저 이름, 유저 이미지를 보내줍니다.
