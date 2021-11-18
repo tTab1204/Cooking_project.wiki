@@ -634,6 +634,23 @@
   ]
  }
 ```
+**[⬆ 맨 위로 가기](#)**
 
+### 특정 호스트 또는 댓글의 싫어요 개수 조회 POST /like/number-of-dislikes
+- 특정 호스트 또는 댓글의 좋아요 개수를 반환합니다.
 
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| hostId | string | 싫어요가 표시된 호스트의 고유 id입니다.
+| reviewId | string | 싫어요가 표시된 댓글의 고유 id입니다.
+| userId | string | 싫어요를 누른 사용자의 고유 id입니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "dislikes.length" : 5,
+}
+```
 **[⬆ 맨 위로 가기](#)**
