@@ -26,6 +26,39 @@ userSchema.methods.generateToken = function (cb) {
 - 이렇게 토큰을 생성하는 함수를 만들었다!
 
 ```js
+// login API
+router.post('/login', (req, res) => {
+  User.findOne({ email: req.body.email }, (err, user) => {
+    if (!user)
+      return res.json({
+        loginSuccess: false,
+        message: 'Auth failed, email not found',
+      });
+
+    user.comparePassword(req.body.password, (err, isMatch) => {
+      if (!isMatch)
+        return res.json({ loginSuccess: false, message: 'Wrong password' });
+
+      user.generateToken((err, user) => {
+        if (err) return res.status(400).send(err);
+
+        // (1)
+        res.cookie('w_authExp', user.tokenExp);
+        res.cookie('w_auth', user.token).status(200).json({
+          loginSuccess: true,
+          userId: user._id,
+        });
+      });
+    });
+  });
+});
+```
+
+- 1번 부분을 보면, 생성한 토큰 정보를 클라이언트에 보관해야 하는데, localStorage, sessionStorage, cookie 등 여러 방법이 있지만 난 cookie에 보관하는 방식을 택했다.
+
+- cookie에 보관하게 된 이유는 [이 링크](https://velog.io/@yaytomato/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%90%EC%84%9C-%EC%95%88%EC%A0%84%ED%95%98%EA%B2%8C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0#%F0%9F%A7%9E%E2%99%82%EF%B8%8Ftldr)를 참고한 결과, localSotrage 방식보다 cookie를 사용한 방식이 보안상 더 뛰어나다고 생각했기 때문이다.
+
+```js
 // 토큰 인증 함수
 userSchema.statics.findByToken = function (token, cb) {
   const user = this;
