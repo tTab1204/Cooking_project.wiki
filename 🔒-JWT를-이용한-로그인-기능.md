@@ -58,19 +58,6 @@ router.post('/login', (req, res) => {
 
 - cookie에 보관하게 된 이유는 [이 링크](https://velog.io/@yaytomato/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%90%EC%84%9C-%EC%95%88%EC%A0%84%ED%95%98%EA%B2%8C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0#%F0%9F%A7%9E%E2%99%82%EF%B8%8Ftldr)를 참고한 결과, localSotrage 방식보다 cookie를 사용한 방식이 보안상 더 뛰어나다고 생각했기 때문이다.
 
-```js
-// 토큰 인증 함수
-userSchema.statics.findByToken = function (token, cb) {
-  const user = this;
-
-  jwt.verify(token, "secret", function (err, decode) {
-    user.findOne({ _id: decode, token: token }, function (err, user) {
-      if (err) return cb(err);
-      cb(null, user);
-    });
-  });
-};
-```
 
 ### 참조 링크
 - [npm jsonwebtoken](https://www.npmjs.com/package/jsonwebtoken)
