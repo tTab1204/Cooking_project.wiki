@@ -25,6 +25,8 @@ userSchema.methods.generateToken = function (cb) {
 - 마찬가지로 토큰 만료 기간 또한 설정해줘야 하기 때문에 `oneHour` 변수를 `tokenExp` 필드에 넣어줍니다.
 - 이렇게 토큰을 생성하는 함수를 만들었습니다!
 
+### 토큰을 생성하면 그 정보를 클라이언트에 저장해야 한다고 했잖아요. 그러면 어디에 저장해야 하는거죠?
+
 ```js
 // login API
 router.post('/login', (req, res) => {
@@ -54,7 +56,7 @@ router.post('/login', (req, res) => {
 });
 ```
 
-- 1번 부분을 보면, 생성한 토큰 정보를 클라이언트에 보관해야 하는데, localStorage, sessionStorage, cookie 등 여러 방법이 있지만 저는 cookie에 보관하는 방식을 택했습니다.
+- 1번 부분을 보면, 생성한 토큰 정보를 클라이언트에 보관해야 하는데, localStorage, sessionStorage, cookie 등 여러 방법이 있지만 저는 **🍪cookie**에 보관하는 방식을 택했습니다.
 
 - cookie에 보관하게 된 이유는 [이 링크](https://velog.io/@yaytomato/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%90%EC%84%9C-%EC%95%88%EC%A0%84%ED%95%98%EA%B2%8C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0#%F0%9F%A7%9E%E2%99%82%EF%B8%8Ftldr)를 참고한 결과, localSotrage 방식보다 cookie를 사용한 방식이 보안상 더 뛰어나다고 생각했기 때문입니다. localStorage에 토큰을 저장한다면 XSS 공격(해커가 클라이언트 브라우저에 Javascript를 삽입해 실행하는 공격)에 취약해지기 때문입니다.
 
