@@ -12,7 +12,6 @@
 
 - [📦 DataBase](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%93%A6-DataBase)
 
-
 ### 📚 Ground Rule
 
 - [GitHub Rule](https://github.com/tTab1204/Cooking_project/wiki/GitHub-Rule)
@@ -20,3 +19,7 @@
 - [Commit Convention](https://github.com/tTab1204/Cooking_project/wiki/Commit-Convention)
 
 - [Coding Convention](https://github.com/tTab1204/Cooking_project/wiki/Coding-Convention)
+
+### ⚙ 기술 관련 내용 정리
+
+- [JWT(JSON Web Token)이란?]()
