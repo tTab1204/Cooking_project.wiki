@@ -1,1 +1,1 @@
-> 저는 로그인을 위해 토큰 인증 방식(JWT)을 사용했습니다. 토큰 인증 방식에 대한 설명은 [여기에서!](https://github.com/tTab1204/Cooking_project/wiki/JWT(JSON-Web-Token)%EB%8A%94-%EC%99%9C-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EA%B1%B8%EA%B9%8C%3F)
+저는 로그인을 위해 토큰 인증 방식(JWT)을 사용했습니다. 토큰 인증 방식에 대한 설명은 [여기에서!](https://github.com/tTab1204/Cooking_project/wiki/JWT(JSON-Web-Token)%EB%8A%94-%EC%99%9C-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EA%B1%B8%EA%B9%8C%3F)
