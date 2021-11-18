@@ -609,7 +609,7 @@
  }
 ```
 
-### 특정 호스트 또는 댓글의 좋아요 개수 조회 POST /likes/number-of-likes
+### 특정 호스트 또는 댓글의 좋아요 개수 조회 POST /like/number-of-likes
 - 특정 호스트 또는 댓글의 좋아요 개수를 반환합니다.
 
 **Request parameters**
