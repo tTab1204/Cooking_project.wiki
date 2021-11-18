@@ -898,3 +898,39 @@
 ```
 
 **[⬆ 맨 위로 가기](#)**
+
+### 특정 호스트에 대한 팔로우 개수 조회 POST /follow/follow-number
+- 특정 호스트에 대한 팔로우 개수를 조회합니다.
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| hostId | string | 팔로우 개수를 조회할 호스트의 고유 id입니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "followNumber" : 6,
+ }
+```
+
+**[⬆ 맨 위로 가기](#)**
+
+### 특정 호스트에 대한 팔로우 개수 조회 POST /follow/follow-number
+- 특정 호스트에 대한 팔로우 개수를 조회합니다.
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| hostId | string | 팔로우 개수를 조회할 호스트의 고유 id입니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "followNumber" : 6,
+ }
+```
+
+**[⬆ 맨 위로 가기](#)**
