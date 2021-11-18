@@ -12,6 +12,16 @@
 
 - [📦 DataBase](https://github.com/Team-Wordi/Wordi/wiki/%F0%9F%93%A6-DataBase)
 
+### 💪 어려웠던 기술&기능 / 해결과정
+- [🔒 HOC 컴포넌트(Auth)를 이용한 권한 인증](https://github.com/tTab1204/Cooking_project/wiki/%F0%9F%94%92-HOC-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8(Auth)%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EA%B6%8C%ED%95%9C-%EC%9D%B8%EC%A6%9D)
+- [🔒 JWT를 이용한 로그인 기능]()
+- [🔒 CORS 이슈]()
+- [🧾 댓글/답글 기능]()
+
+### ⚙ 기술 관련 내용 정리
+
+- [JWT(JSON Web Token)이란?](https://github.com/tTab1204/Cooking_project/wiki/JWT(JSON-Web-Token)%EC%9D%B4%EB%9E%80%3F)
+
 ### 📚 Ground Rule
 
 - [GitHub Rule](https://github.com/tTab1204/Cooking_project/wiki/GitHub-Rule)
@@ -20,8 +30,6 @@
 
 - [Coding Convention](https://github.com/tTab1204/Cooking_project/wiki/Coding-Convention)
 
-### ⚙ 기술 관련 내용 정리
 
-- [JWT(JSON Web Token)이란?](https://github.com/tTab1204/Cooking_project/wiki/JWT(JSON-Web-Token)%EC%9D%B4%EB%9E%80%3F)
 
-### 💪 어려웠던 기술&기능 / 해결과정
+
