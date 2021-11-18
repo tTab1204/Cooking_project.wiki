@@ -69,6 +69,8 @@
 | **POST** /follow/removeFollow| [특정 호스트에 대해 팔로우 취소](#특정-호스트에-대해-팔로우-취소-post-followremoveFollow) | 
 | **POST** /follow/addFollow| [특정 호스트에 대해 팔로우 추가](#특정-호스트에-대해-팔로우우-추가-post-followaddFollow) | 
 
+---
+
 
 ### 회원가입 POST /users/register
 - 프론트에서 이메일, 비밀번호, 유저 성, 유저 이름, 유저 이미지를 보내줍니다.
