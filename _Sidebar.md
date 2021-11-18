@@ -22,6 +22,6 @@
 
 ### ⚙ 기술 관련 내용 정리
 
-- [JWT(JSON Web Token)이란?]()
+- [JWT(JSON Web Token)이란?](https://github.com/tTab1204/Cooking_project/wiki/JWT(JSON-Web-Token)%EC%9D%B4%EB%9E%80%3F)
 
 ### 💪 어려웠던 기술&기능 / 해결과정
