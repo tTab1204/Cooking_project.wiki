@@ -28,7 +28,7 @@ userSchema.methods.generateToken = function (cb) {
 - `jwt.sign(payload, secretKey)`에서 `payload`는 `string`형식이어야 합니다.
 - 그러나 mongodb 에서 생성된 id (user._id)는 `string` 타입이 아니므로, `toHexString` 메서드를 사용해 형변환을 시켜줬습니다.
 
-### 토큰을 생성하면 그 정보를 클라이언트에 저장해야 한다고 했잖아요. 그러면 어디에 저장해야 하는거죠?
+### 토큰을 생성하면 그 정보를 클라이언트에 저장해야 한다고 했잖아요. 어디에 저장해야 하는거죠?
 
 ```js
 // login API
