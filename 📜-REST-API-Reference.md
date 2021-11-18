@@ -3,7 +3,7 @@
 | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
 | [users](#users)  | [hosts](#hosts) | [events](#events)  | [kitchens](#kitchens)  | [like](#like)  |[reviews](#reviews) | [follow](#follow) |
 
-- 💡 query string으로 표시되지 않은 parameters는 body입니다.
+** 💡 query string으로 표시되지 않은 parameters는 body입니다. **
 
 ## users
 | Members | Descriptions |
