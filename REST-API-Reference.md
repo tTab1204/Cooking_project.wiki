@@ -609,5 +609,31 @@
  }
 ```
 
+### 특정 호스트 또는 댓글의 좋아요 개수 조회 POST /likes/number-of-likes
+- 특정 호스트 또는 댓글의 좋아요 개수를 반환합니다.
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| hostId | string | 좋아요가 표시된 호스트의 고유 id입니다.
+| reviewId | string | 좋아요가 표시된 댓글의 고유 id입니다.
+| userId | string | 좋아요를 누른 사용자의 고유 id입니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "likes" : [
+    0 : {
+      "_id" : "60d5ace44d36a66490a49a3a",
+      "hostId" : "60d5889010eedb34205360c8",
+      "userId" :  "60f6fe55e15b0a001550cf69",
+      "createdAt": "2021-06-25T10:16:04.554+00:00",
+      "updatedAt": "2021-06-25T10:16:04.554+00:00",
+    },
+  ]
+ }
+```
+
 
 **[⬆ 맨 위로 가기](#)**
