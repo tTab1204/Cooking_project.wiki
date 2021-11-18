@@ -169,7 +169,7 @@
 ```
 **[⬆ 맨 위로 가기](#)**
 
-#### 장바구니 상품 추가 POST /users/add-to-cart
+### 장바구니 상품 추가 POST /users/add-to-cart
 - 카트에 상품을 추가합니다. 만약 이미 카트 안에 있는 상품이라면 상품의 수량을 업데이트 합니다.
 
 **Request parameters**
@@ -194,7 +194,7 @@
 ```
 **[⬆ 맨 위로 가기](#)**
 
-### 장바구니 상품 삭제 POST /users/payment-success
+### 장바구니 상품 삭제 POST /users/remove-cart-item
 - 상품을 결제합니다. 결제된 상품은 카트에서 삭제되고, 업데이트된 카트 정보를 반환합니다. 결제 내역을 유저 정보에 저장합니다.
 
 **Request parameters**
