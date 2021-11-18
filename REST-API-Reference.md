@@ -67,7 +67,7 @@
 | **POST** /follow/followed| [특정 호스트에 대한 팔로우 여부 확인](#특정-호스트에-대한-팔로우-여부-확인-post-followfollowed) | 
 | **POST** /follow/show-host-followers| [특정 호스트에 대한 팔로워 목록 조회](#특정-호스트에-대한-팔로워-목록-조회-post-followshow-host-followers) | 
 | **POST** /follow/removeFollow| [특정 호스트에 대해 팔로우 취소](#특정-호스트에-대해-팔로우-취소-post-followremoveFollow) | 
-| **POST** /follow/addFollow| [특정 호스트에 대해 팔로우 추가](#특정-호스트에-대해-팔로우우-추가-post-followaddFollow) | 
+| **POST** /follow/addFollow| [특정 호스트에 대해 팔로우 추가](#특정-호스트에-대해-팔로우-추가-post-followaddFollow) | 
 
 ---
 
