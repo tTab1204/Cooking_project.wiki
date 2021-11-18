@@ -19,7 +19,7 @@ userSchema.methods.generateToken = function (cb) {
   });
 };
 ```
-- 비밀 번호가 같다면 token을 생성해주는 함수다.
+- 비밀 번호가 같다면 token을 생성해주는 함수다. (`userSchema`의 method로 생성하였음)
 - `sign` 메서드를 통해(유저 id + secretToken) 토큰을 생성한다.
 - user 스키마의 token 필드에 생성한 토큰 정보를 넣어준다.
 - 마찬가지로 토큰 만료 기간 또한 설정해줘야 하기 때문에 `oneHour` 변수를 `tokenExp` 필드에 넣어준다.
