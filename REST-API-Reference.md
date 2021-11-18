@@ -43,7 +43,7 @@
 | Members | Descriptions |
 |--|--|
 | **POST** /like/number-of-likes| [특정 호스트 또는 댓글의 좋아요 개수 조회](#특정-호스트-또는-댓글의-좋아요-개수-조회-post-likenumber-of-likes) | 
-| **POST** /like/liked| [특정 호스트  또는 댓글의 좋아요 여부 확인](#특정-호스트-또는-댓글의-좋아요-여부-확인-post-likeliked) | 
+| **POST** /like/liked| [특정 호스트 또는 댓글의 좋아요 여부 확인](#특정-호스트-또는-댓글의-좋아요-여부-확인-post-likeliked) | 
 | **POST** /like/number-of-dislikes| [특정 호스트 또는 댓글의 싫어요 개수 조회](#특정-호스트-또는-댓글의-싫어요-개수-조회-post-likenumber-of-dislikes) | 
 | **POST** /like/disliked| [특정 호스트 또는 댓글의 싫어요 여부 확인](#특정-호스트-또는-댓글의-싫어요-여부-확인-post-likedisliked) | 
 | **POST** /like/up-like| [특정 호스트 또는 댓글에 좋아요 추가](#특정-호스트-또는-댓글에-좋아요-추가-post-likeup-like) | 
@@ -623,21 +623,13 @@
 ```json
 {
   "success" : true,
-  "likes" : [
-    0 : {
-      "_id" : "60d5ace44d36a66490a49a3a",
-      "hostId" : "60d5889010eedb34205360c8",
-      "userId" :  "60f6fe55e15b0a001550cf69",
-      "createdAt": "2021-06-25T10:16:04.554+00:00",
-      "updatedAt": "2021-06-25T10:16:04.554+00:00",
-    },
-  ]
+  "likes.length" : 3,
  }
 ```
 **[⬆ 맨 위로 가기](#)**
 
 ### 특정 호스트 또는 댓글의 싫어요 개수 조회 POST /like/number-of-dislikes
-- 특정 호스트 또는 댓글의 좋아요 개수를 반환합니다.
+- 특정 호스트 또는 댓글의 싫어요 개수를 반환합니다.
 
 **Request parameters**
 | Parameter | Type | Description
@@ -653,4 +645,147 @@
   "dislikes.length" : 5,
 }
 ```
+**[⬆ 맨 위로 가기](#)**
+
+### 특정 호스트 또는 댓글의 좋아요 여부 확인 POST /like/liked
+- 특정 호스트 또는 댓글에 이미 좋아요가 있는지를 확인합니다.
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| hostId | string | 좋아요가 표시된 호스트의 고유 id입니다.
+| reviewId | string | 좋이요가 표시된 댓글의 고유 id입니다.
+| userId | string | 좋아요를 누른 사용자의 고유 id입니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "liked" : false,
+}
+```
+**[⬆ 맨 위로 가기](#)**
+
+### 특정 호스트 또는 댓글의 싫어요 여부 확인 POST /like/disliked
+- 특정 호스트 또는 댓글에 이미 싫어요가 있는지를 확인합니다.
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| hostId | string | 싫어요가 표시된 호스트의 고유 id입니다.
+| reviewId | string | 싫어요가 표시된 댓글의 고유 id입니다.
+| userId | string | 싫어요를 누른 사용자의 고유 id입니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "disliked" : true,
+}
+```
+**[⬆ 맨 위로 가기](#)**
+
+### 특정 호스트 또는 댓글에 좋아요 추가 POST /like/up-like
+- 특정 호스트 또는 댓글에 좋아요를 추가합니다. 싫어요가 눌려 있는 호스트 또는 댓글이라면, 싫어요를 DB에서 삭제하고 삭제된 싫어요를 반환합니다.
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| hostId | string | 좋아요를 누른 호스트의 고유 id입니다.
+| reviewId | string | 좋아요를 누른 댓글의 고유 id입니다.
+| userId | string | 좋아요를 추가한 사용자의 고유 id입니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "dislikeResult" :
+    {
+      "_id" : "60d5ace44d36a66490a49a3a",
+      "hostId" : "60d5889010eedb34205360c8",
+      "userId" :  "60f6fe55e15b0a001550cf69",
+      "createdAt": "2021-06-25T10:16:04.554+00:00",
+      "updatedAt": "2021-06-25T10:16:04.554+00:00",
+    }
+ }
+```
+**[⬆ 맨 위로 가기](#)**
+
+### 특정 호스트 또는 댓글에 싫어요 추가 POST /like/up-dislike
+- 특정 호스트 또는 댓글에 싫어요를 추가합니다. 좋아요가 눌려 있는 호스트 또는 댓글이라면, 좋아요를 DB에서 삭제하고 삭제된 좋아요를 반환합니다.
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| hostId | string | 싫어요가 표시된 호스트의 고유 id입니다.
+| reviewId | string | 싫어요가 표시된 댓글의 고유 id입니다.
+| userId | string | 싫어요를 추가한 사용자의 고유 id입니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "likeResult" : 
+    {
+      "_id" : "60d5ace44d36a66490a49a3a",
+      "hostId" : "60d5889010eedb34205360c8",
+      "userId" :  "60f6fe55e15b0a001550cf69",
+      "createdAt": "2021-06-25T10:16:04.554+00:00",
+      "updatedAt": "2021-06-25T10:16:04.554+00:00",
+    }
+ }
+```
+**[⬆ 맨 위로 가기](#)**
+
+### 특정 호스트 또는 댓글에 좋아요 삭제 POST /like/un-like
+- 특정 호스트 또는 댓글에서 좋아요를 삭제합니다. 삭제된 좋아요를 반환합니다.
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| hostId | string | 좋아요가 표시된 호스트의 고유 id입니다.
+| reviewId | string | 좋아요가 표시된 댓글의 고유 id입니다.
+| userId | string | 좋아요를 삭제한 사용자의 고유 id입니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "result" : 
+    {
+      "_id" : "60d5ace44d36a66490a49a3a",
+      "hostId" : "60d5889010eedb34205360c8",
+      "userId" :  "60f6fe55e15b0a001550cf69",
+      "createdAt": "2021-06-25T10:16:04.554+00:00",
+      "updatedAt": "2021-06-25T10:16:04.554+00:00",
+    }
+ }
+```
+**[⬆ 맨 위로 가기](#)**
+
+### 특정 호스트 또는 댓글에 싫어요 삭제 POST /like/un-dislike
+- 특정 호스트 또는 댓글에서 싫어요를 삭제합니다. 삭제된 싫어요를 반환합니다.
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| hostId | string | 싫어요가 표시된 호스트의 고유 id입니다.
+| reviewId | string | 싫어요가 표시된 댓글의 고유 id입니다.
+| userId | string | 싫어요를 삭제한 사용자의 고유 id입니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "result" : 
+    {
+      "_id" : "60d5ace44d36a66490a49a3a",
+      "hostId" : "60d5889010eedb34205360c8",
+      "userId" :  "60f6fe55e15b0a001550cf69",
+      "createdAt": "2021-06-25T10:16:04.554+00:00",
+      "updatedAt": "2021-06-25T10:16:04.554+00:00",
+    }
+ }
+```
+
 **[⬆ 맨 위로 가기](#)**
