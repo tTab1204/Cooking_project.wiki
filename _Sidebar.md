@@ -6,7 +6,7 @@
 
 - [🛠 Skill Spec [BackEnd]](https://github.com/tTab1204/Cooking_project/wiki/%F0%9F%9B%A0-Skill-Spec-%5BBackEnd%5D)
 
-- [📜 REST API Reference](https://github.com/tTab1204/Cooking_project/wiki/REST-API-Reference)
+- [📜 REST API Reference](https://github.com/tTab1204/Cooking_project/wiki/%F0%9F%93%9C-REST-API-Reference)
 
 - [📁 Directory Structure](https://github.com/tTab1204/Cooking_project/wiki/%F0%9F%93%81-Directory-Structure)
 
