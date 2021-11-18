@@ -917,19 +917,99 @@
 
 **[⬆ 맨 위로 가기](#)**
 
-### 특정 호스트에 대한 팔로우 개수 조회 POST /follow/follow-number
-- 특정 호스트에 대한 팔로우 개수를 조회합니다.
+### 특정 호스트에 대한 팔로우 여부 확인 POST /follow/followed
+- 특정 호스트에 대한 팔로우 여부를 확인합니다. 반환 값 타입은 boolean입니다.
 
 **Request parameters**
 | Parameter | Type | Description
 |--|--|--
-| hostId | string | 팔로우 개수를 조회할 호스트의 고유 id입니다.
+| hostId | string | 팔로우 여부를 확인할 호스트의 고유 id입니다.
+| userFrom | string | 팔로우를 한 사용자의 고유 id입니다.
 
 **Response**
 ```json
 {
   "success" : true,
-  "followNumber" : 6,
+  "followed" : true,
+ }
+```
+
+**[⬆ 맨 위로 가기](#)**
+
+### 특정 호스트에 대한 팔로워 목록 조회 POST /follow/show-host-followers
+- 특정 호스트에 대한 팔로워 목록을 조회합니다. 팔로워 목록이 담긴 배열을 반환합니다.
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| hostId | string | 팔로워 목록을 확인할 호스트의 고유 id입니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "followers" : [
+    0 : {
+         "_id" : "60d5ace44d36a66490a49a3a",
+         "userFrom" :  "60f6fe55e15b0a001550cf69",
+         "hostId" : "60d5889010eedb34205360c8",
+         "hostName" : "Jong-Hun",
+         "createdAt": "2021-06-25T10:16:04.554+00:00",
+         "updatedAt": "2021-06-25T10:16:04.554+00:00",
+        },
+   ]
+ }
+```
+
+**[⬆ 맨 위로 가기](#)**
+
+### 특정 호스트에 대해 팔로우 취소 POST /follow/removeFollow
+- 특정 호스트에 대해 팔로우를 취소합니다. 취소된 팔로우 객체를 반환합니다.
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| hostId | string | 취소된 팔로우에 대한 호스트의 고유 id입니다.
+| userFrom | string | 팔로우를 취소한 사용자의 고유 id입니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "doc" : {
+         "_id" : "60d5ace44d36a66490a49a3a",
+         "userFrom" :  "60f6fe55e15b0a001550cf69",
+         "hostId" : "60d5889010eedb34205360c8",
+         "hostName" : "Jong-Hun",
+         "createdAt": "2021-06-25T10:16:04.554+00:00",
+         "updatedAt": "2021-06-25T10:16:04.554+00:00",
+        },
+ }
+```
+
+**[⬆ 맨 위로 가기](#)**
+
+### 특정 호스트에 대해 팔로우 추가 POST /follow/addFollow
+- 특정 호스트에 대해 팔로우를 추가합니다. 추가된 팔로우 객체를 반환합니다.
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| hostId | string | 추가된 팔로우에 대한 호스트의 고유 id입니다.
+| userFrom | string | 팔로우를 추가한 사용자의 고유 id입니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "doc" : {
+         "_id" : "60d5ace44d36a66490a49a3a",
+         "userFrom" :  "60f6fe55e15b0a001550cf69",
+         "hostId" : "60d5889010eedb34205360c8",
+         "hostName" : "Jong-Hun",
+         "createdAt": "2021-06-25T10:16:04.554+00:00",
+         "updatedAt": "2021-06-25T10:16:04.554+00:00",
+        },
  }
 ```
 
