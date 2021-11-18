@@ -791,3 +791,34 @@
 ```
 
 **[⬆ 맨 위로 가기](#)**
+
+### 댓글 등록 POST /reviews/save-review
+- 특정 호스트에게 댓글을 추가합니다. 추가한 댓글을 반환합니다. 
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| writer | string | 댓글을 작성한 사용자의 고유 id입니다.
+| hostId | string | 댓글이 추가된 호스트의 고유 id입니다.
+| content | string | 댓글의 내용입니다.
+| responseTo | string | 답글이 된다면, 그 부모가 되는 댓글의 고유 id입니다.
+
+
+**Response**
+```json
+{
+  "success" : true,
+  "review" : 
+    {
+      "_id" : "60d5ace44d36a66490a49a3a",
+      "writer" :  "60f6fe55e15b0a001550cf69",
+      "hostId" : "60d5889010eedb34205360c8",
+      "content" : "이거 정말 맛있네요!",
+      "responseTo" : "60f6fe55e15b0a001550cf69",
+      "createdAt": "2021-06-25T10:16:04.554+00:00",
+      "updatedAt": "2021-06-25T10:16:04.554+00:00",
+    }
+ }
+```
+
+**[⬆ 맨 위로 가기](#)**
