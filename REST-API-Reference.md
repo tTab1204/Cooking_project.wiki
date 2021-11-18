@@ -822,3 +822,79 @@
 ```
 
 **[⬆ 맨 위로 가기](#)**
+
+### 특정 호스트에 대한 댓글 목록 조회 POST /reviews/show-reviews
+- 특정 호스트에 대한 댓글 목록을 조회합니다. 댓글 목록이 담긴 배열을 반환합니다.
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| hostId | string | 댓글 목록을 조회할 호스트의 고유 id입니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "reviews" : [
+    0 : {
+         "_id" : "60d5ace44d36a66490a49a3a",
+         "writer" :  "60f6fe55e15b0a001550cf69",
+         "hostId" : "60d5889010eedb34205360c8",
+         "content" : "이거 정말 맛있네요!",
+         "responseTo" : "60f6fe55e15b0a001550cf69",
+         "createdAt": "2021-06-25T10:16:04.554+00:00",
+         "updatedAt": "2021-06-25T10:16:04.554+00:00",
+        },
+   ]
+ }
+```
+
+**[⬆ 맨 위로 가기](#)**
+
+### 댓글 수정 POST /reviews/correct-review
+- 댓글을 수정합니다. 수정된 댓글을 포함한 전체 댓글 배열을 반환합니다.
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| reviewId | string | 수정할 댓글의 고유 id입니다.
+| content | string | 수정된 댓글 내용입니다.
+| hostId | string | 수정된 댓글이 적힌 host의 고유 id입니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "reviews" : [
+    0 : {
+         "_id" : "60d5ace44d36a66490a49a3a",
+         "writer" :  "60f6fe55e15b0a001550cf69",
+         "hostId" : "60d5889010eedb34205360c8",
+         "content" : "이거 정말 맛있네요!",
+         "responseTo" : "60f6fe55e15b0a001550cf69",
+         "createdAt": "2021-06-25T10:16:04.554+00:00",
+         "updatedAt": "2021-06-25T10:16:04.554+00:00",
+        },
+   ]
+ }
+```
+
+**[⬆ 맨 위로 가기](#)**
+
+### 댓글 삭제 POST /reviews/delete-review
+- 댓글을 삭제합니다. 삭제된 댓글의 고유 id를 반환합니다.
+
+**Request parameters**
+| Parameter | Type | Description
+|--|--|--
+| reviewId | string | 삭제할 댓글의 고유 id입니다.
+
+**Response**
+```json
+{
+  "success" : true,
+  "deletedId" : "60f6fe55e15b0a001550cf69",
+ }
+```
+
+**[⬆ 맨 위로 가기](#)**
