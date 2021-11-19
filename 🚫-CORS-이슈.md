@@ -42,10 +42,26 @@ app.use(cors())
 
 - 프록시 서버는 '헤더를 추가하거나 요청을 허용/거부하는 역할을 중간에서 해주기 때문에 `Access-Control-Allow-Origin : *`의 헤더를 담아 응답해준다' 라고 이해했습니다. 
 
-- 따라서 
+- 따라서 프론트에서 `http-proxy-middleware`라는 패키지를 설치한 뒤, `setUpProxy.js` 파일을 생성해
+
+```js
+const { createProxyMiddleware } = require('http-proxy-middleware');
+
+module.exports = function(app) {
+  app.use(
+    '/api',
+    createProxyMiddleware({
+      target: 'http://localhost:5000',
+      changeOrigin: true,
+    })
+  );
+};
+```
+- 위와 같이 작성해 이슈를 해결했습니다!
 
 ### 결론
 
 ### 참조 링크
+[http-proxy-middleware](https://www.npmjs.com/package/http-proxy-middleware)
 [CORS는 왜 이렇게 우리를 힘들게 할까?](https://evan-moon.github.io/2020/05/21/about-cors/)
 [CORS와 Webpack DevServer Proxy](https://react.vlpt.us/redux-middleware/09-cors-and-proxy.html)
