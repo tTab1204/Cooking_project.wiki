@@ -34,6 +34,8 @@ app.use(cors())
 // 기본적으로 origin : *이 설정됩니다.
 ```
 
+- 하지만, 최종적으로 선택한 방법은 서버측에서 해결하는 것이 아닌 클라이언트 측에서 해결하는 방식이었습니다. 먼저 제가 해결한 방식은 다음과 같습니다.
+
 #### 2. 클라이언트 측 해결방식
 
 👉 추가로 검색한 결과, 서버가 아닌 프론트단에서도 **프록시 설정**을 통해 이 문제를 해결할 수 있는 방법이 있다는 걸 알게 되었습니다. 
@@ -57,11 +59,16 @@ module.exports = function(app) {
   );
 };
 ```
-- 위와 같이 작성해 이슈를 해결했습니다!
+- 위와 같이 작성해 에러를 해결했습니다!
 
 ### 결론
+- 저는 최종적으로 **프록시 설정을 통해 클라이언트 측에서 에러를 해결했습니다.**
+
+- 저는 FE 개발자를 목표로 공부하고 있기 때문에, 추후 실제 업무에서는 서버 헤더를 설정할 수 있는 상황이 없을 것이라 생각해서 클라이언트 쪽에서 해결하는 방식이 맞다고 생각했습니다. 
+
+- 인증, JWT와 더불어 어려웠던 기능이었습니다.😂 CORS 정책이라는 개념에 대한 이해를 먼저 해야 했기에 해결하는데 시간이 오래 걸렸기 때문이지 않을까 싶습니다!
 
 ### 참조 링크
-[http-proxy-middleware](https://www.npmjs.com/package/http-proxy-middleware)
-[CORS는 왜 이렇게 우리를 힘들게 할까?](https://evan-moon.github.io/2020/05/21/about-cors/)
-[CORS와 Webpack DevServer Proxy](https://react.vlpt.us/redux-middleware/09-cors-and-proxy.html)
+- [http-proxy-middleware](https://www.npmjs.com/package/http-proxy-middleware)
+- [CORS는 왜 이렇게 우리를 힘들게 할까?](https://evan-moon.github.io/2020/05/21/about-cors/)
+- [CORS와 Webpack DevServer Proxy](https://react.vlpt.us/redux-middleware/09-cors-and-proxy.html)
