@@ -21,7 +21,9 @@
 
 👉 **이후 저는 "그럼, 서버 쪽에서 현재 요청하는 도메인(localhost:3000)을 허용해주면 되는거 아닌가?" 라는 생각을 했습니다.**
 
-- 검색 결과 express에서는 이를 해결해주는 미들웨어인 `cors`가 있었습니다.
+- HTTP 응답헤더에 `Access-Control-Allow-Origin : *(=all) 혹은 Access-Control-Allow-Origin: localhost:3000` 이렇게 설정한다면 해결이 될 거라 생각했습니다.
+
+- 검색 결과 express에서는 이를 쉽게 해결해주는 미들웨어인 `cors`가 있었습니다.
 
 ```js
 const express = require('express')
@@ -29,9 +31,20 @@ const cors = require('cors')
 const app = express()
  
 app.use(cors())
+// 기본적으로 origin : *이 설정됩니다.
 ```
 
 #### 2. 클라이언트 측 해결방식
+
+👉 추가로 검색한 결과, 서버가 아닌 프론트단에서도 **프록시 설정**을 통해 이 문제를 해결할 수 있는 방법이 있다는 걸 알게 되었습니다. 
+
+> 프록시 서버: 브라우저와 서버를 통신하는 과정 중간에서 정보교환을 도와주는 중간 서버 ( 브라우저 - 프록시 서버 - 서버 )
+
+- 프록시 서버는 '헤더를 추가하거나 요청을 허용/거부하는 역할을 중간에서 해주기 때문에 `Access-Control-Allow-Origin : *`의 헤더를 담아 응답해준다' 라고 이해했습니다. 
+
+- 따라서 
+
+### 결론
 
 ### 참조 링크
 [CORS는 왜 이렇게 우리를 힘들게 할까?](https://evan-moon.github.io/2020/05/21/about-cors/)
