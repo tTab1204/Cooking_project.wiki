@@ -21,7 +21,41 @@
 
 - `POST /login:` 이메일, 비밀번호를 보내면 refreshToken과 accessToken을 리턴합니다.
 
-- `POST /silent-refresh:` 쿠키에 담긴 refreshToken이 자동으로 보내지면 새로운 refreshToken과 accessToken을 리턴합니다.`
+- `POST /silent-refresh:` 쿠키에 담긴 refreshToken이 자동으로 보내지면 새로운 refreshToken과 accessToken을 리턴합니다.
+
+- `slient-refresh`라는 API가 추가되었습니다.
+
+```js
+onLogin = (email, password) => {
+    const data = {
+        email,
+        password,
+    };
+    axios.post('/login', data)
+        .then(onLoginSuccess)
+        .catch(error => {
+            // ... 에러 처리
+        });
+}
+
+onSilentRefresh = () => {
+    axios.post('/silent-refresh', data)
+        .then(onLoginSuccess)
+        .catch(error => {
+            // ... 로그인 실패 처리
+        });
+}
+
+onLoginSuccess = response => {
+    const { accessToken } = response.data;
+
+    // accessToken 설정
+    axios.defaults.headers.common['Authorization'] = `Bearer ${accessToken}`;
+
+    // accessToken 만료하기 1분 전에 로그인 연장
+    setTimeout(onSilentRefresh, JWT_EXPIRRY_TIME - 60000);
+}
+```
 
 
 
