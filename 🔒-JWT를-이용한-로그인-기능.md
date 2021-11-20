@@ -49,7 +49,7 @@ router.post('/login', (req, res) => {
 - 그러나 쿠키에 저장하는 방식 또한, 쿠키에 세션 id나 accessToken을 저장해 인증에 이용하는 구조에 CSRF 취약점이 있다면 인증 정보가 쿠키에 담겨 서버로 보내집니다. 해커는 유저 권한으로 정보를 가져오거나 액션을 수행할 수 있습니다.
 
 ### 그럼 쿠키에 저장해도 문제잖아요?
-- 이는 AccessToken과 RefreshToken을 활용하는 방안으로 개선해야할 부분입니다. 개선 방안은 다음 링크를 참고해주세요!([개선 방안]())
+- 이는 AccessToken과 RefreshToken을 활용하는 방안으로 개선해야할 부분입니다. 개선 방안은 다음 링크를 참고해주세요!([개선 방안](https://github.com/tTab1204/Cooking_project/wiki/AccessToken%EA%B3%BC-RefreshToken%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0))
 
 
 ### 참조 링크
