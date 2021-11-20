@@ -34,9 +34,14 @@ useEffect(() => {
 
 ### 프로젝트 적용
 
-- 저는 
+- 저는 다음과 같이 **키워드 검색**을 할 때, 디바운싱을 적용해 주었습니다.
+
+- 키워드 검색 시에 음절마다 API 호출이 일어나는게 과도하다고 생각해서, `delayedApiCall`이라는 함수를 만들어 적용해줬습니다.
+
+- 400ms 동안 입력(이벤트)이 없다면 입력이 끝난 것으로 치고 함수를 호출하게 됩니다.
 
 ```js
+// lodash 라이브러리 사용
 import _ from 'lodash';
 
 const inputRef = useRef(null);
@@ -50,3 +55,59 @@ const searchHandler = e => {
    delayedApiCall(e.target.value);
 };
 ```
+
+### ⚙ Throttling & Debouncing의 작동 코드
+
+```js
+// Throttling
+let timer;
+const throttle = (callback, delay) => {
+  if(!timer) {
+    timer = setTimeout(()=>{
+      timer = null;
+      callback();
+    }, delay);
+  }
+}
+```
+
+1) 특정 함수가 실행되려고 할 때, timer가 존재하는지 확인합니다. (바로 실행되지는 않습니다)
+
+2) timer가 없다면 callback 함수를 예약합니다.
+
+3) delay시간 후 timer는 없어지고, 예약했던 함수를 실행합니다.
+
+4) 그러므로 delay시간동안은 timer가 있으므로 아무리 많이 호출해도 callback함수는 특정 시간마다 한 번 실행됩니다.
+
+5) delay만큼 시간이 지났다면 timer가 사라졌으므로 그 다음 동작이 setTimeout에 예약됩니다.
+
+```js
+// Debouncing
+let timer;
+const debounce = (callback, delay) => {
+  if(timer){
+    clearTimeout(timer);
+  }
+  timer = setTimeout(callback, delay);
+}
+```
+
+1) 특정 함수가 실행되려고 할 때, timer가 존재하는지 확인합니다. (바로 실행되진 않습니다)
+
+2) timer가 있다면? timer 예약을 취소합니다.
+
+3) 그리고 timer가 있든 없든 callback함수가 delay시간 뒤 실행되도록 예약합니다.
+
+4) delay시간만큼 흐르기 전에, 다시 해당 callback함수를 실행하고자 하면 이전 예약을 취소하고 다시 예약합니다.
+
+5) 계속 callback 함수를 실행하고자 하면 최종 실행되는 시간이 계속 지연됩니다.
+
+6) delay시간 안에 다시 함수를 실행시키지 않으면 원래 하려던 동작을 하게됩니다.
+
+### 결론
+- Throttling & Debouncing의 개념 자체는 크게 어렵지 않았습니다. 
+
+- 그러나 라이브러리가 아닌 실제 코드를 봤을 때는?😂 이해하는데 시간이 오래 걸렸습니다.
+
+- 두 개념을 알게 된 이후로 계속 이벤트 호출, 리렌더링에 신경쓰게 되는 저를 발견했습니다 :)
+
