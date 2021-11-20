@@ -55,6 +55,7 @@ const searchHandler = e => {
    delayedApiCall(e.target.value);
 };
 ```
+---
 
 ### ⚙ Throttling & Debouncing의 작동 코드
 
@@ -80,6 +81,8 @@ const throttle = (callback, delay) => {
 4) 그러므로 delay시간동안은 timer가 있으므로 아무리 많이 호출해도 callback함수는 특정 시간마다 한 번 실행됩니다.
 
 5) delay만큼 시간이 지났다면 timer가 사라졌으므로 그 다음 동작이 setTimeout에 예약됩니다.
+
+---
 
 ```js
 // Debouncing
