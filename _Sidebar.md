@@ -22,6 +22,8 @@
 
 - [JWT를 왜 사용하는 걸까?](https://github.com/tTab1204/Cooking_project/wiki/JWT(JSON-Web-Token)%EB%8A%94-%EC%99%9C-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EA%B1%B8%EA%B9%8C%3F)
 
+- [AccessToken과 RefreshToken을 사용하는 이유](https://github.com/tTab1204/Cooking_project/wiki/AccessToken%EA%B3%BC-RefreshToken%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)
+
 ### 📚 Ground Rule
 
 - [GitHub Rule](https://github.com/tTab1204/Cooking_project/wiki/GitHub-Rule)
