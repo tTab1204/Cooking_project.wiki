@@ -35,3 +35,18 @@ useEffect(() => {
 ### 프로젝트 적용
 
 - 저는 
+
+```js
+import _ from 'lodash';
+
+const inputRef = useRef(null);
+
+const delayedApiCall = useRef(
+    _.debounce(value => refreshFunction(value), 400),
+).current;
+
+const searchHandler = e => {
+   setSearchTerm(e.target.value);
+   delayedApiCall(e.target.value);
+};
+```
