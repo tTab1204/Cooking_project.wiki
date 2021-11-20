@@ -40,7 +40,7 @@
 #### 보안성
 - 클라이언트가 서버에 요청을 보낼 때, 더 이상 쿠키를 전달하지 않음으로 쿠키를 사용함으로 인해 발생하는 취약점이 사라진다. 
 - 하지만, 토큰을 사용하는 환경에서도 취약점이 존재 할 수 있다. [그렇다면 이를 해결하기 위해서는 어떻게 해야 할까?](https://github.com/tTab1204/Cooking_project/wiki/AccessToken%EA%B3%BC-RefreshToken%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)
-해결 방법을 검색 & 고민한 흔적입니다! 
+- 위의 링크는 Access & RefreshToken 관련 글로 이어집니다!
 
 ### 참조 링크
 - [프론트에서 안전하게 로그인하기](https://velog.io/@yaytomato/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%90%EC%84%9C-%EC%95%88%EC%A0%84%ED%95%98%EA%B2%8C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0#%F0%9F%A7%9E%E2%99%82%EF%B8%8Ftldr)
