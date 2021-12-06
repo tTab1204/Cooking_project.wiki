@@ -37,9 +37,8 @@
 #### 무상태(stateless) & 확장성(scalability)
 - 더 이상 유저의 인증 정보를 서버나 세션에 담아두지 않기 때문에 위에서 말한 문제점인 세션, 확장성 문제가 해결될 수 있다.
 - 세션이 존재하지 않으니, 유저들이 로그인 되어있는지 안되어있는지 신경 쓰지 않으면서 서버를 손쉽게 확장 할 수 있다는 뜻이다!
-#### 보안성
-- 클라이언트가 서버에 요청을 보낼 때, 더 이상 쿠키를 전달하지 않음으로 쿠키를 사용함으로 인해 발생하는 취약점이 사라진다. 
-- 하지만, 토큰을 사용하는 환경에서도 취약점이 존재 할 수 있다. [그렇다면 이를 해결하기 위해서는 어떻게 해야 할까?](https://github.com/tTab1204/Cooking_project/wiki/AccessToken%EA%B3%BC-RefreshToken%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)
+#### 보안 측면
+- 서버 인증 방식과 토큰 인증 방식은 모두 각각의 보안 취약점이 존재한다. [그렇다면 토큰 인증 방식에서 이를 해결하기 위해서는 어떻게 해야 할까?](https://github.com/tTab1204/Cooking_project/wiki/AccessToken%EA%B3%BC-RefreshToken%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)
 - 위의 링크는 Access & RefreshToken 관련 글로 이어집니다!
 
 ### 참조 링크
