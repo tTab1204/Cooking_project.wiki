@@ -5,27 +5,24 @@
 ```js
 const jwt = require("jsonwebtoken");
 
-// 토큰 생성 함수
-userSchema.methods.generateToken = function (cb) {
-  const user = this;
-  const token = jwt.sign(user._id.toHexString(), "secret");
-  const oneHour = moment().add(1, "hour").valueOf();
 
-  user.tokenExp = oneHour;
-  user.token = token;
-  user.save(function (err, user) {
-    if (err) return cb(err);
-    cb(null, user);
-  });
-};
+ const userId = user._id;
+ const oneHour = moment().add(1, 'hour').valueOf();
+ // 토큰 생성 코드
+ const token = jwt.sign(
+   { exp: oneHour, userId: userId },
+    process.env.JWT_SECRET,
+ );
+
+ res.cookie('w_auth', token).status(200).json({ loginSuccess: true });
 ```
-- 비밀 번호가 같다면 token을 생성해주는 함수입니다. (`userSchema`의 method로 생성하였음)
+- 로그인 시 token을 생성해주는 함수입니다.
 - `sign` 메서드를 통해(유저 id + secretToken) 토큰을 생성합니다.
-- **user 스키마의 token 필드에 생성한 토큰 정보를 넣어줍니다.** << 현재 해결 방안을 적용 중인 부분입니다. 
-- 마찬가지로 토큰 만료 기간 또한 설정해줘야 하기 때문에 `oneHour` 변수를 `tokenExp` 필드에 넣어줍니다.
-- 이렇게 토큰을 생성하는 함수를 만들었습니다.
+- 서버에서는 클라이언트에서 받은 토큰(Header + payload)를 복호화 하여, 서버에 저장된 `process.env.JWT_SECRET`(시크릿 키)와 조합하여 새로 시그니처 코드를 만들어 보고, 그게 클라이언트에서 받은 토큰의 시그니처 키가 같다면 인증된 사용자라고 증명이 됩니다.
+- 토큰 만료 기간 또한 설정해줘야 하기 때문에 `oneHour` 변수를 `tokenExp` 필드에 넣어줍니다.
+- 발행한 토큰은 쿠키에 담아서 클라이언트로 보내줍니다. 클라이언트는 쿠키를 
 
-### 추가적인 이슈(크리티컬한 이슈)
+### 추가적인 이슈(크리티컬한 이슈) - 현재는 해결된 이슈입니다!
 - 토큰 인증방식은 **'확장성'**에 큰 장점이 있습니다. 그러나 저는 현재 인증 기능 동작을 위해 DB에 직접 토큰 정보를 저장하는 방식을 사용(클라이언트의 토큰 정보와 서버의 토큰 정보가 일치하는지 확인)하기 때문에, 토큰 인증 방식을 사용한다고는 하지만, 서버 인증 방식과 차이점이 없는 상황입니다. '확장성'이라는 토큰 인증 방식의 장점을 활용하지 못하는 상태입니다.
 
 #### 해결 방안
@@ -46,19 +43,7 @@ userSchema.methods.generateToken = function (cb) {
 
 ### 토큰을 생성하면 그 정보를 클라이언트에 저장해야 한다고 했잖아요. <br /> 클라이언트 어디에 저장해야 하는거죠?
 
-```js
-// login API
-router.post('/login', (req, res) => {
-        // ...
-        // (1)
-        res.cookie('w_authExp', user.tokenExp);
-        res.cookie('w_auth', user.token).status(200).json({
-          loginSuccess: true,
-          userId: user._id,
-});
-```
-
-- 1번 부분을 보면, 생성한 토큰 정보를 클라이언트에 보관해야 하는데, localStorage, sessionStorage, cookie 등 여러 방법이 있지만 저는 **🍪cookie**에 보관하는 방식을 택했습니다.
+- localStorage, sessionStorage, cookie 등 여러 방법이 있지만 저는 **🍪cookie**에 보관하는 방식을 택했습니다.
 
 - cookie에 보관하게 된 이유는 [이 링크](https://velog.io/@yaytomato/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%90%EC%84%9C-%EC%95%88%EC%A0%84%ED%95%98%EA%B2%8C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0#%F0%9F%A7%9E%E2%99%82%EF%B8%8Ftldr)를 참고한 결과, localSotrage 방식보다 cookie를 사용한 방식이 보안상 더 뛰어나다고 생각했기 때문입니다. localStorage에 토큰을 저장한다면 XSS 공격(해커가 클라이언트 브라우저에 Javascript를 삽입해 실행하는 공격)에 취약해지기 때문입니다.
 
